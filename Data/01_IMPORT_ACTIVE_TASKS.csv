@@ -1,0 +1,771 @@
+﻿Summary,Description,Issue Type,Priority,Due Date,Owner Label,Week Label,Workstream Label,Record Label
+"[PLAN-W09-A] Complete ML SRS, conceptual design and Paper I progress","Plan reference: PLAN-W09-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W09; proposed start: 2026-09-21; due: 2026-09-25
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Deliver detection requirements, dataset/split plan, metric definitions and ML component diagram; attach honest Paper I progress and guide questions.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): SETUP-01, SETUP-02
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-09-25,owner-abhishek,w09,ml-detection,planned
+[PLAN-W09-G] Complete feed/dashboard SRS and assemble Presentation II,"Plan reference: PLAN-W09-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W09; proposed start: 2026-09-21; due: 2026-09-25
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Deliver feed requirements, dashboard wireframes and storage concept; combine SRS/design/Paper I evidence and rehearse for the 21–28 September slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): SETUP-01, SETUP-02
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-09-25,owner-gayatri,w09,threat-dashboard,planned
+[PLAN-W09-S] Complete resolver SRS and conceptual architecture,"Plan reference: PLAN-W09-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W09; proposed start: 2026-09-21; due: 2026-09-25
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Deliver protocol/cache/error requirements, use-case and component diagrams plus query sequence; review interfaces with both teammates and confirm presentation slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): SETUP-01, SETUP-02
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-09-25,owner-saksham,w09,backend-integration,planned
+[REPORT-W09] Compile W09 weekly report with evidence,"Plan reference: REPORT-W09 (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W09; proposed start: 2026-09-21; due: 2026-09-27
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W09-A, PLAN-W09-G, PLAN-W09-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-09-27,owner-saksham,w09,academic-evidence,planned
+[PLAN-W10-A] Build reproducible DGA baseline and inference contract,"Plan reference: PLAN-W10-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W10; proposed start: 2026-09-28; due: 2026-10-04
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Version dataset provenance and leakage-safe splits; train simple baseline; expose predict(domain) with label/score/model version; report baseline metrics without claiming target achievement.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W09-A
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-10-04,owner-abhishek,w10,ml-detection,planned
+"[PLAN-W10-G] Build feed ingestion, indicator store and dashboard skeleton","Plan reference: PLAN-W10-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W10; proposed start: 2026-09-28; due: 2026-10-04
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Ingest one permitted domain feed; normalise/deduplicate and store source/expiry; implement allowlist precedence and dashboard query-log view using fixtures.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W09-G
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-10-04,owner-gayatri,w10,threat-dashboard,planned
+"[PLAN-W10-S] Build UDP resolver, cache and policy integration","Plan reference: PLAN-W10-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W10; proposed start: 2026-09-28; due: 2026-10-04
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Implement UDP forwarding, blocking and TTL-aware cache with unit tests; invalidate/recheck cached allow decisions after policy changes; define logs and model timeout contract.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W09-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-10-04,owner-saksham,w10,backend-integration,planned
+[REPORT-W10] Compile W10 weekly report with evidence,"Plan reference: REPORT-W10 (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W10; proposed start: 2026-09-28; due: 2026-10-04
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W10-A, PLAN-W10-G, PLAN-W10-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-10-04,owner-abhishek,w10,academic-evidence,planned
+[PLAN-W11-A] Add tunnelling windows and passive-analysis prototype,"Plan reference: PLAN-W11-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W11; proposed start: 2026-10-05; due: 2026-10-11
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Use multi-query windows for tunnelling features; parse authorised PCAP/Zeek samples; integrate model behind agreed interface and measure inference time.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W10-A, PLAN-W10-G, PLAN-W10-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-10-11,owner-abhishek,w11,ml-detection,planned
+[PLAN-W11-G] Add STIX/TAXII refresh and live dashboard integration,"Plan reference: PLAN-W11-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W11; proposed start: 2026-10-05; due: 2026-10-11
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Poll permitted TAXII service or documented local test server; handle pagination, expiry and failures; display domain/source IP/action/reason from resolver logs.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W10-A, PLAN-W10-G, PLAN-W10-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-10-11,owner-gayatri,w11,threat-dashboard,planned
+[PLAN-W11-S] Integrate detector and test DoH/DTLS transports,"Plan reference: PLAN-W11-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W11; proposed start: 2026-10-05; due: 2026-10-11
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Wire policy/model with bounded timeouts; implement DoH and DTLS using validated libraries; test certificate/errors and document unresolved protocol feasibility blockers.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W10-A, PLAN-W10-G, PLAN-W10-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-10-11,owner-saksham,w11,backend-integration,planned
+[REPORT-W11] Compile W11 weekly report with evidence,"Plan reference: REPORT-W11 (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W11; proposed start: 2026-10-05; due: 2026-10-11
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W11-A, PLAN-W11-G, PLAN-W11-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-10-11,owner-gayatri,w11,academic-evidence,planned
+[PLAN-W12-A] Prepare detection evaluation and manuscript sections for Review II,"Plan reference: PLAN-W12-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W12; proposed start: 2026-10-12; due: 2026-10-16
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Record precision/recall/F1/FPR and split protocol; separate DGA and tunnelling results; contribute reproducible methods and honest initial findings to Manuscripts I and II.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W11-A, PLAN-W11-G, PLAN-W11-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-10-16,owner-abhishek,w12,ml-detection,planned
+[PLAN-W12-G] Complete requirements/design chapters and review package,"Plan reference: PLAN-W12-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W12; proposed start: 2026-10-12; due: 2026-10-16
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Finish ER/data-flow/UI design and requirements traceability; assemble Part II report and both manuscript sections with source references for guide review.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W11-A, PLAN-W11-G, PLAN-W11-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-10-16,owner-gayatri,w12,threat-dashboard,planned
+[PLAN-W12-S] Verify integrated system and prepare technical design evidence,"Plan reference: PLAN-W12-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W12; proposed start: 2026-10-12; due: 2026-10-16
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Run unit/integration tests, architecture/sequence/class diagrams and protocol smoke tests; capture environment and gaps; coordinate hard/soft Review II package.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W11-A, PLAN-W11-G, PLAN-W11-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-10-16,owner-saksham,w12,backend-integration,planned
+[REPORT-W12] Compile W12 weekly report with evidence,"Plan reference: REPORT-W12 (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W12; proposed start: 2026-10-12; due: 2026-10-18
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W12-A, PLAN-W12-G, PLAN-W12-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-10-18,owner-saksham,w12,academic-evidence,planned
+[PLAN-W13-A] Freeze evaluated detector and prepare model demonstration,"Plan reference: PLAN-W13-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W13; proposed start: 2026-10-19; due: 2026-10-23
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Version model and evaluation scripts; show benign/DGA/tunnelling examples from safe fixtures; explain false positives and limitations; prepare manuscript progress slides.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W12-A, PLAN-W12-G, PLAN-W12-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-10-23,owner-abhishek,w13,ml-detection,planned
+[PLAN-W13-G] Prepare live dashboard demonstration and evidence,"Plan reference: PLAN-W13-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W13; proposed start: 2026-10-19; due: 2026-10-23
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Demonstrate feed-to-block-to-log flow and passive report view; prepare detailed UI/storage design and test screenshots; rehearse Presentation III.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W12-A, PLAN-W12-G, PLAN-W12-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-10-23,owner-gayatri,w13,threat-dashboard,planned
+[PLAN-W13-S] Prepare reproducible end-to-end demo and benchmarks,"Plan reference: PLAN-W13-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W13; proposed start: 2026-10-19; due: 2026-10-23
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Measure average and p95/p99 resolution latency by cache state and workload; compare average to <100 ms target; test transport/failure cases and package a safe offline demo.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W12-A, PLAN-W12-G, PLAN-W12-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-10-23,owner-saksham,w13,backend-integration,planned
+[REPORT-W13] Compile W13 weekly report with evidence,"Plan reference: REPORT-W13 (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W13; proposed start: 2026-10-19; due: 2026-10-25
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W13-A, PLAN-W13-G, PLAN-W13-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-10-25,owner-abhishek,w13,academic-evidence,planned
+[PLAN-W14-A] Address model feedback and complete both manuscript drafts,"Plan reference: PLAN-W14-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W14; proposed start: 2026-10-26; due: 2026-11-01
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Resolve recorded presentation feedback; contribute cited methods, actual results and limitations; confirm both manuscript topics/templates with guide.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W13-A
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-11-01,owner-abhishek,w14,ml-detection,planned
+[PLAN-W14-G] Assemble complete report and manuscript review bundle,"Plan reference: PLAN-W14-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W14; proposed start: 2026-10-26; due: 2026-11-01
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Combine all report chapters, screenshots and final manuscript drafts; check consistent names, roles and citations; prepare guide review bundle for 1 November.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W13-G
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-11-01,owner-gayatri,w14,threat-dashboard,planned
+[PLAN-W14-S] Freeze reproducible release candidate and deployment guide,"Plan reference: PLAN-W14-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W14; proposed start: 2026-10-26; due: 2026-11-01
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Verify installation from clean environment, configuration examples, test commands and demo fixtures; back up source/models/results and record remaining defects.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W13-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-11-01,owner-saksham,w14,backend-integration,planned
+[REPORT-W14] Compile W14 weekly report with evidence,"Plan reference: REPORT-W14 (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W14; proposed start: 2026-10-26; due: 2026-11-01
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W14-A, PLAN-W14-G, PLAN-W14-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-11-01,owner-gayatri,w14,academic-evidence,planned
+[PLAN-W15-A] Resolve manuscript and evaluation review comments,"Plan reference: PLAN-W15-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W15; proposed start: 2026-11-02; due: 2026-11-04
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Complete guide feedback on model methods/results; retain changes and unaddressed questions; do not fabricate experimental outcomes.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W14-A
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-11-04,owner-abhishek,w15,ml-detection,planned
+[PLAN-W15-G] Coordinate Part III hard/soft review by 4 November,"Plan reference: PLAN-W15-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W15; proposed start: 2026-11-02; due: 2026-11-04
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Submit complete report and both final drafts for guide review; record feedback, approvals and tracked corrections; finalise dashboard screenshots.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W14-G
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-11-04,owner-gayatri,w15,threat-dashboard,planned
+[PLAN-W15-S] Resolve release/report technical review comments,"Plan reference: PLAN-W15-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W15; proposed start: 2026-11-02; due: 2026-11-04
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Fix prioritised defects, rerun regression and update deployment/architecture documentation; obtain review feedback by 4 November.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W14-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-11-04,owner-saksham,w15,backend-integration,planned
+[REPORT-W15] Compile W15 weekly report with evidence,"Plan reference: REPORT-W15 (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W15; proposed start: 2026-11-02; due: 2026-11-08
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W15-A, PLAN-W15-G, PLAN-W15-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-11-08,owner-saksham,w15,academic-evidence,planned
+[PLAN-W16-A] Submit Manuscripts I and II as separate files,"Plan reference: PLAN-W16-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W16; proposed start: 2026-11-09; due: 2026-11-13
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Check guide-approved manuscript versions, citations, authorship and required format; submit within 12–15 November and retain acknowledgements.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W15-A
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-11-13,owner-abhishek,w16,ml-detection,planned
+[PLAN-W16-G] Audit final submission assets and prepare viva pack,"Plan reference: PLAN-W16-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W16; proposed start: 2026-11-09; due: 2026-11-13
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Check report/manuscript cross-references, screenshots and permissions; assemble brief demo script and individual contribution summaries; archive receipt copies.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W15-G
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-11-13,owner-gayatri,w16,threat-dashboard,planned
+[PLAN-W16-S] Submit final report and freeze submission release,"Plan reference: PLAN-W16-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W16; proposed start: 2026-11-09; due: 2026-11-13
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Check approved report and required copies; submit within 12–15 November; tag repository release and store report receipt plus reproducible artifact manifest.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W15-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-11-13,owner-saksham,w16,backend-integration,planned
+[REPORT-W16] Compile W16 weekly report with evidence,"Plan reference: REPORT-W16 (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W16; proposed start: 2026-11-09; due: 2026-11-15
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W16-A, PLAN-W16-G, PLAN-W16-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-11-15,owner-abhishek,w16,academic-evidence,planned
+[PLAN-W17-A] Prepare detection viva and attend assigned internal slot,"Plan reference: PLAN-W17-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W17; proposed start: 2026-11-16; due: 2026-11-20
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Explain datasets, leakage, model choices, FPR and tunnelling limits; practise safe demo and record examiner feedback for own contribution.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W16-A
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-11-20,owner-abhishek,w17,ml-detection,planned
+"[PLAN-W17-G] Coordinate internal slot, dashboard viva and evidence","Plan reference: PLAN-W17-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W17; proposed start: 2026-11-16; due: 2026-11-20
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Confirm slot within 16–21 November; prepare feed/dashboard explanations and submission documents; record actual attendance/feedback.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W16-G
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-11-20,owner-gayatri,w17,threat-dashboard,planned
+[PLAN-W17-S] Verify demo environment and backend internal viva,"Plan reference: PLAN-W17-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W17; proposed start: 2026-11-16; due: 2026-11-20
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Run clean-start demo with offline fallback; explain cache/policy/transport trade-offs and benchmarks; record examination feedback.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W16-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-11-20,owner-saksham,w17,backend-integration,planned
+[REPORT-W17] Compile W17 weekly report with evidence,"Plan reference: REPORT-W17 (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W17; proposed start: 2026-11-16; due: 2026-11-22
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W17-A, PLAN-W17-G, PLAN-W17-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-11-22,owner-gayatri,w17,academic-evidence,planned
+[PLAN-W18-A] Prepare external detection defence and correct approved issues,"Plan reference: PLAN-W18-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W18; proposed start: 2026-11-23; due: 2026-11-29
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Review internal feedback, verify model evidence and demonstrate own contribution; attend only the assigned slot, not an assumed date.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W17-A
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-11-29,owner-abhishek,w18,ml-detection,planned
+[PLAN-W18-G] Coordinate external slot and final evidence pack,"Plan reference: PLAN-W18-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W18; proposed start: 2026-11-23; due: 2026-11-29
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Confirm assigned slot within 23 November–1 December; prepare report, manuscripts, asset index and dashboard demo; track actual examination status.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W17-G
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-11-29,owner-gayatri,w18,threat-dashboard,planned
+[PLAN-W18-S] Rehearse reproducible external demo and preserve release,"Plan reference: PLAN-W18-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W18; proposed start: 2026-11-23; due: 2026-11-29
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Verify backups, configuration and offline fallback; explain backend/integration results and attend assigned external slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W17-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-11-29,owner-saksham,w18,backend-integration,planned
+[REPORT-W18] Compile W18 weekly report with evidence,"Plan reference: REPORT-W18 (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W18; proposed start: 2026-11-23; due: 2026-11-29
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W18-A, PLAN-W18-G, PLAN-W18-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-11-29,owner-saksham,w18,academic-evidence,planned
+[PLAN-W19-A] Close detection handover after external examination,"Plan reference: PLAN-W19-A (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W19; proposed start: 2026-11-30; due: 2026-12-01
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+If already examined, archive model/data provenance and results; otherwise complete assigned viva by 1 December; record evidence.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W18-A
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-12-01,owner-abhishek,w19,ml-detection,planned
+[PLAN-W19-G] Close academic evidence and asset archive,"Plan reference: PLAN-W19-G (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W19; proposed start: 2026-11-30; due: 2026-12-01
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Record actual external-exam completion and final report/manuscript receipts; archive permitted assets and unresolved follow-up instructions.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W18-G
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-12-01,owner-gayatri,w19,threat-dashboard,planned
+[PLAN-W19-S] Close project release and technical handover,"Plan reference: PLAN-W19-S (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W19; proposed start: 2026-11-30; due: 2026-12-01
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Confirm exam completion by 1 December; preserve source/config/model checksums and setup guide; record remaining limitations without claiming unbuilt scope.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W18-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,Medium,2026-12-01,owner-saksham,w19,backend-integration,planned
+[REPORT-W19] Compile W19 weekly report with evidence,"Plan reference: REPORT-W19 (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W19; proposed start: 2026-11-30; due: 2026-12-01
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Collect updates from all three members: executive summary and actual sprint status; UML/OOAD work; Jira links; active branches and merged PRs; CI/CD status; unit-test totals and pass rate; key defect/challenge; next-week goals. Attach report in the institute format and obtain required signatures. Use N/A where no test/build exists; never invent completed work. For historical weeks, reconstruct only from dated evidence and mark gaps.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W19-A, PLAN-W19-G, PLAN-W19-S
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: weekly instruction Major Project -27 syllabus IBM - 7 AI_DS (IBM)_16.07.2026.pdf; Week 1.pdf (format example only)",Task,Medium,2026-12-01,owner-abhishek,w19,academic-evidence,planned
+[M05] Presentation II,"Plan reference: M05 (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W10; proposed start: 2026-09-21; due: 2026-09-28
+Date basis: Official milestone window end
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Offline: SRS, conceptual design, progress of Paper I. Coordinator owns collection/submission; all three members contribute and verify their sections. Exact presentation/exam day is assigned by the institute; confirm it instead of treating the last day as your slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W09-A, PLAN-W09-G, PLAN-W09-S
+Source: Official schedule: uploads/image-1.png, row 5.
+Assets: image-1.png; relevant report/presentation/manuscript files",Task,High,2026-09-28,owner-gayatri,w10,academic-evidence,planned
+[M06] Review II — Part II,"Plan reference: M06 (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W12; proposed start: 2026-10-12; due: 2026-10-18
+Date basis: Official milestone window end
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Guide review in hard and soft copy: report Requirements Analysis and Design; sections of Manuscripts I and II. Coordinator owns collection/submission; all three members contribute and verify their sections. Exact presentation/exam day is assigned by the institute; confirm it instead of treating the last day as your slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W12-A, PLAN-W12-G, PLAN-W12-S
+Source: Official schedule: uploads/image-1.png, row 6.
+Assets: image-1.png; relevant report/presentation/manuscript files",Task,High,2026-10-18,owner-saksham,w12,academic-evidence,planned
+[M07] Presentation III,"Plan reference: M07 (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W14; proposed start: 2026-10-19; due: 2026-10-26
+Date basis: Official milestone window end
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Offline: detailed design, implementation and testing; progress of Papers I and II. Coordinator owns collection/submission; all three members contribute and verify their sections. Exact presentation/exam day is assigned by the institute; confirm it instead of treating the last day as your slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W13-A, PLAN-W13-G, PLAN-W13-S
+Source: Official schedule: uploads/image-1.png, row 7.
+Assets: image-1.png; relevant report/presentation/manuscript files",Task,High,2026-10-26,owner-abhishek,w14,academic-evidence,planned
+[M08] Final guide review — Part III,"Plan reference: M08 (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W15; proposed start: 2026-11-01; due: 2026-11-04
+Date basis: Official milestone window end
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Hard and soft copy: complete project report (all chapters) and final drafts of Manuscripts I and II. Coordinator owns collection/submission; all three members contribute and verify their sections. Exact presentation/exam day is assigned by the institute; confirm it instead of treating the last day as your slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W14-A, PLAN-W14-G, PLAN-W14-S
+Source: Official schedule: uploads/image-1.png, row 8.
+Assets: image-1.png; relevant report/presentation/manuscript files",Task,High,2026-11-04,owner-gayatri,w15,academic-evidence,planned
+[M09] Manuscript I & II final submission,"Plan reference: M09 (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W16; proposed start: 2026-11-12; due: 2026-11-15
+Date basis: Official milestone window end
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Submit Manuscript I and Manuscript II in separate files. Coordinator owns collection/submission; all three members contribute and verify their sections. Exact presentation/exam day is assigned by the institute; confirm it instead of treating the last day as your slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W16-A
+Source: Official schedule: uploads/image-1.png, row 9.
+Assets: image-1.png; relevant report/presentation/manuscript files",Task,High,2026-11-15,owner-abhishek,w16,academic-evidence,planned
+[M10] Project report submission,"Plan reference: M10 (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W16; proposed start: 2026-11-12; due: 2026-11-15
+Date basis: Official milestone window end
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Submit final project report and retain acknowledgement. Coordinator owns collection/submission; all three members contribute and verify their sections. Exact presentation/exam day is assigned by the institute; confirm it instead of treating the last day as your slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W16-S
+Source: Official schedule: uploads/image-1.png, row 10.
+Assets: image-1.png; relevant report/presentation/manuscript files",Task,High,2026-11-15,owner-saksham,w16,academic-evidence,planned
+[M11] Project internal examination,"Plan reference: M11 (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W17; proposed start: 2026-11-16; due: 2026-11-21
+Date basis: Official milestone window end
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Confirm actual assigned slot and prepare demonstration, report and viva. Coordinator owns collection/submission; all three members contribute and verify their sections. Exact presentation/exam day is assigned by the institute; confirm it instead of treating the last day as your slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W17-A, PLAN-W17-G, PLAN-W17-S
+Source: Official schedule: uploads/image-1.png, row 11.
+Assets: image-1.png; relevant report/presentation/manuscript files",Task,High,2026-11-21,owner-gayatri,w17,academic-evidence,planned
+[M12] Project external examination,"Plan reference: M12 (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W19; proposed start: 2026-11-23; due: 2026-12-01
+Date basis: Official milestone window end
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Confirm actual assigned slot and prepare demonstration, report and viva. Coordinator owns collection/submission; all three members contribute and verify their sections. Exact presentation/exam day is assigned by the institute; confirm it instead of treating the last day as your slot.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): PLAN-W18-A, PLAN-W18-G, PLAN-W18-S
+Source: Official schedule: uploads/image-1.png, row 12.
+Assets: image-1.png; relevant report/presentation/manuscript files",Task,High,2026-12-01,owner-saksham,w19,academic-evidence,planned
+[SETUP-01] Create Scrum space and invite the team,"Plan reference: SETUP-01 (NOT a Jira issue key)
+Owner: Gayatri Patil — Threat Intelligence & Dashboard Lead
+Calendar week: W09; proposed start: 2026-09-22; due: 2026-09-23
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Create DNS Filtering Service (suggested key DNSF), invite all three real Atlassian users, import active CSV once, bulk-assign by owner labels, configure board and create only current/future weekly sprints.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): Confirm scope and inputs with team
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-09-23,owner-gayatri,w09,project-setup,planned
+[SETUP-02] Audit current progress and reconcile past milestones,"Plan reference: SETUP-02 (NOT a Jira issue key)
+Owner: Saksham Pathak — DNS Backend & Integration Lead
+Calendar week: W09; proposed start: 2026-09-22; due: 2026-09-23
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Check actual completion of M01–M04 and W01–W08 against files, PRs and submission receipts; confirm Presentation II slot. List unfinished prerequisites, owners and revised dates; retain original official windows. Do not backdate sprint completion.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): Confirm scope and inputs with team
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-09-23,owner-saksham,w09,project-setup,planned
+[SETUP-03] Verify research/assets and current evaluation readiness,"Plan reference: SETUP-03 (NOT a Jira issue key)
+Owner: Abhishek Kumrawat — AI/ML & Detection Lead
+Calendar week: W09; proposed start: 2026-09-22; due: 2026-09-23
+Date basis: Proposed planning date, not an institute deadline
+Status evidence: Not assessed — planned, not claimed completed
+
+Scope and acceptance criteria:
+Verify paper bibliographic details against PDFs, dataset permissions and current code/model availability; identify missing manuscript topics/templates; put uncertain targets and schedule risk in the Presentation II update.
+
+Definition of Done: attach the actual artifact/PR/test result or submission evidence, obtain peer review, and record limitations. A due date passing is not proof of completion. Use safe, authorised data and test environments.
+
+Dependencies / prerequisites (plan references, link manually after import): Confirm scope and inputs with team
+Source: Proposed task decomposition; DNS_Filtering.pdf slides 9, 13–18; weekly report template pp. 1–2.
+Assets: See ASSET_REGISTER.md; attach relevant files manually",Task,High,2026-09-23,owner-abhishek,w09,project-setup,planned
