@@ -1,0 +1,320 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1623" height="963" viewBox="0 0 1623 963">
+<rect x="0.0" y="0.0" width="1623.0" height="963.0" fill="#FAFBFC"/>
+<text x="40.0" y="46.0" font-family="Helvetica" font-size="17" fill="#1E2A3A" font-weight="bold">Entity–Relationship Model — Threat Intelligence Feed Store and Dashboard Analytics</text>
+<text x="40.0" y="68.0" font-family="Helvetica" font-size="10.5" fill="#5A6472">DNS Filtering Service  ·  DNSF-2 / PLAN-W09-G  ·  owner: Gayatri Patil  ·  target dialect: SQLite  ·  v1.0 (draft for guide review)</text>
+<text x="40.0" y="86.0" font-family="Helvetica" font-size="9.5" fill="#8A94A2" font-style="italic">Scope note: feed + dashboard storage only. The resolver writes query_log; the ML components supply model_name/model_score. Those components are specified in the companion SRS documents.</text>
+<rect x="42.0" y="121.0" width="320.0" height="250.0" fill="#000000" rx="7" fill-opacity="0.05"/>
+<rect x="40.0" y="118.0" width="320.0" height="250.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="7"/>
+<rect x="40.0" y="118.0" width="320.0" height="32.0" fill="#0FA3A3" rx="7"/>
+<rect x="40.0" y="142.0" width="320.0" height="8.0" fill="#0FA3A3"/>
+<text x="52.0" y="139.0" font-family="Courier" font-size="12.5" fill="#FFFFFF" font-weight="bold">feed_source</text>
+<text x="50.0" y="164.5" font-family="Courier" font-size="7.5" fill="#F0523D" font-weight="bold">PK</text>
+<text x="76.0" y="164.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">id</text>
+<text x="350.0" y="164.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="41.0" y="171.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="76.0" y="185.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">name</text>
+<text x="350.0" y="185.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="76.0" y="206.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">kind</text>
+<text x="350.0" y="206.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="41.0" y="213.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="76.0" y="227.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">url</text>
+<text x="350.0" y="227.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="76.0" y="248.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">licence_note</text>
+<text x="350.0" y="248.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="41.0" y="255.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="76.0" y="269.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">enabled</text>
+<text x="350.0" y="269.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<text x="76.0" y="290.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">refresh_interval_s</text>
+<text x="350.0" y="290.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="41.0" y="297.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="76.0" y="311.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">default_ttl_s</text>
+<text x="350.0" y="311.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<text x="76.0" y="332.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">last_sync_at</text>
+<text x="350.0" y="332.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="41.0" y="339.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="76.0" y="353.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">last_status</text>
+<text x="350.0" y="353.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="438.0" y="121.0" width="300.0" height="166.0" fill="#000000" rx="7" fill-opacity="0.05"/>
+<rect x="436.0" y="118.0" width="300.0" height="166.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="7"/>
+<rect x="436.0" y="118.0" width="300.0" height="32.0" fill="#F0523D" rx="7"/>
+<rect x="436.0" y="142.0" width="300.0" height="8.0" fill="#F0523D"/>
+<text x="448.0" y="139.0" font-family="Courier" font-size="12.5" fill="#FFFFFF" font-weight="bold">indicator_source</text>
+<text x="446.0" y="164.5" font-family="Courier" font-size="7.5" fill="#7A5AF0" font-weight="bold">PF</text>
+<text x="472.0" y="164.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">indicator_id</text>
+<text x="726.0" y="164.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="437.0" y="171.0" width="298.0" height="21.0" fill="#FAFBFC"/>
+<text x="446.0" y="185.5" font-family="Courier" font-size="7.5" fill="#7A5AF0" font-weight="bold">PF</text>
+<text x="472.0" y="185.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">source_id</text>
+<text x="726.0" y="185.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<text x="472.0" y="206.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">external_id</text>
+<text x="726.0" y="206.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="437.0" y="213.0" width="298.0" height="21.0" fill="#FAFBFC"/>
+<text x="472.0" y="227.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">stix_id</text>
+<text x="726.0" y="227.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="472.0" y="248.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">confidence</text>
+<text x="726.0" y="248.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">real</text>
+<rect x="437.0" y="255.0" width="298.0" height="21.0" fill="#FAFBFC"/>
+<text x="472.0" y="269.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">added_at</text>
+<text x="726.0" y="269.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="814.0" y="121.0" width="340.0" height="271.0" fill="#000000" rx="7" fill-opacity="0.05"/>
+<rect x="812.0" y="118.0" width="340.0" height="271.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="7"/>
+<rect x="812.0" y="118.0" width="340.0" height="32.0" fill="#F0523D" rx="7"/>
+<rect x="812.0" y="142.0" width="340.0" height="8.0" fill="#F0523D"/>
+<text x="824.0" y="139.0" font-family="Courier" font-size="12.5" fill="#FFFFFF" font-weight="bold">indicator</text>
+<text x="822.0" y="164.5" font-family="Courier" font-size="7.5" fill="#F0523D" font-weight="bold">PK</text>
+<text x="848.0" y="164.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">id</text>
+<text x="1142.0" y="164.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="813.0" y="171.0" width="338.0" height="21.0" fill="#FAFBFC"/>
+<text x="848.0" y="185.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">domain</text>
+<text x="1142.0" y="185.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="848.0" y="206.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">domain_reversed</text>
+<text x="1142.0" y="206.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="813.0" y="213.0" width="338.0" height="21.0" fill="#FAFBFC"/>
+<text x="848.0" y="227.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">threat_type</text>
+<text x="1142.0" y="227.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="848.0" y="248.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">confidence</text>
+<text x="1142.0" y="248.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">real</text>
+<rect x="813.0" y="255.0" width="338.0" height="21.0" fill="#FAFBFC"/>
+<text x="848.0" y="269.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">match_subdomains</text>
+<text x="1142.0" y="269.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<text x="848.0" y="290.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">first_seen</text>
+<text x="1142.0" y="290.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="813.0" y="297.0" width="338.0" height="21.0" fill="#FAFBFC"/>
+<text x="848.0" y="311.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">last_seen</text>
+<text x="1142.0" y="311.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="848.0" y="332.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">valid_from</text>
+<text x="1142.0" y="332.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="813.0" y="339.0" width="338.0" height="21.0" fill="#FAFBFC"/>
+<text x="848.0" y="353.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">valid_until</text>
+<text x="1142.0" y="353.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="848.0" y="374.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">is_active</text>
+<text x="1142.0" y="374.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="1230.0" y="121.0" width="345.0" height="313.0" fill="#000000" rx="7" fill-opacity="0.05"/>
+<rect x="1228.0" y="118.0" width="345.0" height="313.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="7"/>
+<rect x="1228.0" y="118.0" width="345.0" height="32.0" fill="#3D7BEA" rx="7"/>
+<rect x="1228.0" y="142.0" width="345.0" height="8.0" fill="#3D7BEA"/>
+<text x="1240.0" y="139.0" font-family="Courier" font-size="12.5" fill="#FFFFFF" font-weight="bold">query_log</text>
+<text x="1238.0" y="164.5" font-family="Courier" font-size="7.5" fill="#F0523D" font-weight="bold">PK</text>
+<text x="1264.0" y="164.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">id</text>
+<text x="1563.0" y="164.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="1229.0" y="171.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="185.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">ts</text>
+<text x="1563.0" y="185.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="1264.0" y="206.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">client_ip</text>
+<text x="1563.0" y="206.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="1229.0" y="213.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="227.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">qname</text>
+<text x="1563.0" y="227.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="1264.0" y="248.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">qtype</text>
+<text x="1563.0" y="248.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="1229.0" y="255.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="269.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">transport</text>
+<text x="1563.0" y="269.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="1264.0" y="290.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">action</text>
+<text x="1563.0" y="290.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="1229.0" y="297.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="311.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">reason_code</text>
+<text x="1563.0" y="311.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="1238.0" y="332.5" font-family="Courier" font-size="7.5" fill="#3D7BEA" font-weight="bold">FK</text>
+<text x="1264.0" y="332.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">matched_indicator_id</text>
+<text x="1563.0" y="332.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="1229.0" y="339.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="353.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">model_name</text>
+<text x="1563.0" y="353.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="1264.0" y="374.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">model_score</text>
+<text x="1563.0" y="374.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">real</text>
+<rect x="1229.0" y="381.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="395.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">latency_ms</text>
+<text x="1563.0" y="395.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">real</text>
+<text x="1264.0" y="416.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">upstream_rcode</text>
+<text x="1563.0" y="416.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="42.0" y="566.0" width="320.0" height="250.0" fill="#000000" rx="7" fill-opacity="0.05"/>
+<rect x="40.0" y="563.0" width="320.0" height="250.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="7"/>
+<rect x="40.0" y="563.0" width="320.0" height="32.0" fill="#0FA3A3" rx="7"/>
+<rect x="40.0" y="587.0" width="320.0" height="8.0" fill="#0FA3A3"/>
+<text x="52.0" y="584.0" font-family="Courier" font-size="12.5" fill="#FFFFFF" font-weight="bold">feed_sync_run</text>
+<text x="50.0" y="609.5" font-family="Courier" font-size="7.5" fill="#F0523D" font-weight="bold">PK</text>
+<text x="76.0" y="609.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">id</text>
+<text x="350.0" y="609.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="41.0" y="616.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="50.0" y="630.5" font-family="Courier" font-size="7.5" fill="#3D7BEA" font-weight="bold">FK</text>
+<text x="76.0" y="630.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">source_id</text>
+<text x="350.0" y="630.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<text x="76.0" y="651.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">started_at</text>
+<text x="350.0" y="651.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="41.0" y="658.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="76.0" y="672.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">finished_at</text>
+<text x="350.0" y="672.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="76.0" y="693.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">status</text>
+<text x="350.0" y="693.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="41.0" y="700.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="76.0" y="714.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">added_count</text>
+<text x="350.0" y="714.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<text x="76.0" y="735.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">updated_count</text>
+<text x="350.0" y="735.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="41.0" y="742.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="76.0" y="756.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">expired_count</text>
+<text x="350.0" y="756.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<text x="76.0" y="777.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">http_status</text>
+<text x="350.0" y="777.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="41.0" y="784.0" width="318.0" height="21.0" fill="#FAFBFC"/>
+<text x="76.0" y="798.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">error_text</text>
+<text x="350.0" y="798.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="438.0" y="566.0" width="300.0" height="229.0" fill="#000000" rx="7" fill-opacity="0.05"/>
+<rect x="436.0" y="563.0" width="300.0" height="229.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="7"/>
+<rect x="436.0" y="563.0" width="300.0" height="32.0" fill="#2EA46A" rx="7"/>
+<rect x="436.0" y="587.0" width="300.0" height="8.0" fill="#2EA46A"/>
+<text x="448.0" y="584.0" font-family="Courier" font-size="12.5" fill="#FFFFFF" font-weight="bold">allowlist_entry</text>
+<text x="446.0" y="609.5" font-family="Courier" font-size="7.5" fill="#F0523D" font-weight="bold">PK</text>
+<text x="472.0" y="609.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">id</text>
+<text x="726.0" y="609.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="437.0" y="616.0" width="298.0" height="21.0" fill="#FAFBFC"/>
+<text x="472.0" y="630.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">pattern</text>
+<text x="726.0" y="630.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="472.0" y="651.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">match_type</text>
+<text x="726.0" y="651.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="437.0" y="658.0" width="298.0" height="21.0" fill="#FAFBFC"/>
+<text x="472.0" y="672.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">scope</text>
+<text x="726.0" y="672.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="472.0" y="693.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">reason</text>
+<text x="726.0" y="693.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="437.0" y="700.0" width="298.0" height="21.0" fill="#FAFBFC"/>
+<text x="472.0" y="714.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">created_by</text>
+<text x="726.0" y="714.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="472.0" y="735.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">created_at</text>
+<text x="726.0" y="735.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="437.0" y="742.0" width="298.0" height="21.0" fill="#FAFBFC"/>
+<text x="472.0" y="756.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">expires_at</text>
+<text x="726.0" y="756.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="472.0" y="777.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">is_active</text>
+<text x="726.0" y="777.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="814.0" y="566.0" width="340.0" height="208.0" fill="#000000" rx="7" fill-opacity="0.05"/>
+<rect x="812.0" y="563.0" width="340.0" height="208.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="7"/>
+<rect x="812.0" y="563.0" width="340.0" height="32.0" fill="#7A5AF0" rx="7"/>
+<rect x="812.0" y="587.0" width="340.0" height="8.0" fill="#7A5AF0"/>
+<text x="824.0" y="584.0" font-family="Courier" font-size="12.5" fill="#FFFFFF" font-weight="bold">passive_run</text>
+<text x="822.0" y="609.5" font-family="Courier" font-size="7.5" fill="#F0523D" font-weight="bold">PK</text>
+<text x="848.0" y="609.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">id</text>
+<text x="1142.0" y="609.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="813.0" y="616.0" width="338.0" height="21.0" fill="#FAFBFC"/>
+<text x="848.0" y="630.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">source_file</text>
+<text x="1142.0" y="630.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="848.0" y="651.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">kind</text>
+<text x="1142.0" y="651.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="813.0" y="658.0" width="338.0" height="21.0" fill="#FAFBFC"/>
+<text x="848.0" y="672.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">started_at</text>
+<text x="1142.0" y="672.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="848.0" y="693.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">finished_at</text>
+<text x="1142.0" y="693.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="813.0" y="700.0" width="338.0" height="21.0" fill="#FAFBFC"/>
+<text x="848.0" y="714.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">records_parsed</text>
+<text x="1142.0" y="714.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<text x="848.0" y="735.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">flagged_count</text>
+<text x="1142.0" y="735.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="813.0" y="742.0" width="338.0" height="21.0" fill="#FAFBFC"/>
+<text x="848.0" y="756.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">status</text>
+<text x="1142.0" y="756.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="1230.0" y="566.0" width="345.0" height="250.0" fill="#000000" rx="7" fill-opacity="0.05"/>
+<rect x="1228.0" y="563.0" width="345.0" height="250.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="7"/>
+<rect x="1228.0" y="563.0" width="345.0" height="32.0" fill="#7A5AF0" rx="7"/>
+<rect x="1228.0" y="587.0" width="345.0" height="8.0" fill="#7A5AF0"/>
+<text x="1240.0" y="584.0" font-family="Courier" font-size="12.5" fill="#FFFFFF" font-weight="bold">passive_finding</text>
+<text x="1238.0" y="609.5" font-family="Courier" font-size="7.5" fill="#F0523D" font-weight="bold">PK</text>
+<text x="1264.0" y="609.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">id</text>
+<text x="1563.0" y="609.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="1229.0" y="616.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1238.0" y="630.5" font-family="Courier" font-size="7.5" fill="#3D7BEA" font-weight="bold">FK</text>
+<text x="1264.0" y="630.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">run_id</text>
+<text x="1563.0" y="630.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<text x="1264.0" y="651.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">client_ip</text>
+<text x="1563.0" y="651.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="1229.0" y="658.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="672.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">qname</text>
+<text x="1563.0" y="672.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="1264.0" y="693.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">detection</text>
+<text x="1563.0" y="693.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="1229.0" y="700.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="714.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">score</text>
+<text x="1563.0" y="714.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">real</text>
+<text x="1238.0" y="735.5" font-family="Courier" font-size="7.5" fill="#3D7BEA" font-weight="bold">FK</text>
+<text x="1264.0" y="735.5" font-family="Courier" font-size="9.5" fill="#1E2A3A" font-weight="bold">matched_indicator_id</text>
+<text x="1563.0" y="735.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<rect x="1229.0" y="742.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="756.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">first_ts</text>
+<text x="1563.0" y="756.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<text x="1264.0" y="777.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">last_ts</text>
+<text x="1563.0" y="777.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">text</text>
+<rect x="1229.0" y="784.0" width="343.0" height="21.0" fill="#FAFBFC"/>
+<text x="1264.0" y="798.5" font-family="Courier" font-size="9.5" fill="#1E2A3A">hit_count</text>
+<text x="1563.0" y="798.5" font-family="Courier" font-size="8.5" fill="#8A94A2" text-anchor="end">int</text>
+<line x1="360.0" y1="201.0" x2="436.0" y2="201.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="369.0" y1="194.0" x2="369.0" y2="208.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="436.0" y1="201.0" x2="425.0" y2="195.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="436.0" y1="201.0" x2="425.0" y2="201.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="436.0" y1="201.0" x2="425.0" y2="207.0" stroke="#5A6472" stroke-width="1.3"/>
+<rect x="368.4" y="177.0" width="59.3" height="16.0" fill="#FAFBFC" rx="8"/>
+<text x="398.0" y="189.0" font-family="Helvetica" font-size="9" fill="#5A6472" text-anchor="middle">contributes</text>
+<text x="375.0" y="217.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold">1</text>
+<text x="421.0" y="217.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold" text-anchor="end">N</text>
+<line x1="736.0" y1="201.0" x2="812.0" y2="201.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="736.0" y1="201.0" x2="747.0" y2="195.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="736.0" y1="201.0" x2="747.0" y2="201.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="736.0" y1="201.0" x2="747.0" y2="207.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="803.0" y1="194.0" x2="803.0" y2="208.0" stroke="#5A6472" stroke-width="1.3"/>
+<rect x="747.6" y="177.0" width="52.7" height="16.0" fill="#FAFBFC" rx="8"/>
+<text x="774.0" y="189.0" font-family="Helvetica" font-size="9" fill="#5A6472" text-anchor="middle">identifies</text>
+<text x="751.0" y="217.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold">N</text>
+<text x="797.0" y="217.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold" text-anchor="end">1</text>
+<line x1="1152.0" y1="253.5" x2="1228.0" y2="253.5" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="1161.0" y1="246.5" x2="1161.0" y2="260.5" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="1228.0" y1="253.5" x2="1217.0" y2="247.5" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="1228.0" y1="253.5" x2="1217.0" y2="253.5" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="1228.0" y1="253.5" x2="1217.0" y2="259.5" stroke="#5A6472" stroke-width="1.3"/>
+<rect x="1159.5" y="229.5" width="61.0" height="16.0" fill="#FAFBFC" rx="8"/>
+<text x="1190.0" y="241.5" font-family="Helvetica" font-size="9" fill="#5A6472" text-anchor="middle">matched by</text>
+<text x="1167.0" y="269.5" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold">1</text>
+<text x="1213.0" y="269.5" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold" text-anchor="end">N</text>
+<line x1="110.0" y1="368.0" x2="110.0" y2="563.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="103.0" y1="377.0" x2="117.0" y2="377.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="110.0" y1="563.0" x2="104.0" y2="552.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="110.0" y1="563.0" x2="110.0" y2="552.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="110.0" y1="563.0" x2="116.0" y2="552.0" stroke="#5A6472" stroke-width="1.3"/>
+<rect x="120.0" y="456.5" width="74.8" height="16.0" fill="#FAFBFC" rx="8"/>
+<text x="127.0" y="468.5" font-family="Helvetica" font-size="9" fill="#5A6472">is refreshed by</text>
+<text x="101.0" y="386.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold" text-anchor="end">1</text>
+<text x="101.0" y="547.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold" text-anchor="end">N</text>
+<line x1="1152.0" y1="667.0" x2="1228.0" y2="667.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="1161.0" y1="660.0" x2="1161.0" y2="674.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="1228.0" y1="667.0" x2="1217.0" y2="661.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="1228.0" y1="667.0" x2="1217.0" y2="667.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="1228.0" y1="667.0" x2="1217.0" y2="673.0" stroke="#5A6472" stroke-width="1.3"/>
+<rect x="1164.8" y="643.0" width="50.4" height="16.0" fill="#FAFBFC" rx="8"/>
+<text x="1190.0" y="655.0" font-family="Helvetica" font-size="9" fill="#5A6472" text-anchor="middle">produces</text>
+<text x="1167.0" y="683.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold">1</text>
+<text x="1213.0" y="683.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A" font-weight="bold" text-anchor="end">N</text>
+<line x1="586.0" y1="563.0" x2="586.0" y2="507.0" stroke="#2EA46A" stroke-width="1.3" stroke-dasharray="5 4"/>
+<line x1="586.0" y1="507.0" x2="1288.0" y2="507.0" stroke="#2EA46A" stroke-width="1.3" stroke-dasharray="5 4"/>
+<line x1="1288.0" y1="507.0" x2="1288.0" y2="431.0" stroke="#2EA46A" stroke-width="1.3" stroke-dasharray="5 4"/>
+<line x1="1288.0" y1="431.0" x2="1282.0" y2="442.0" stroke="#2EA46A" stroke-width="1.3"/>
+<line x1="1288.0" y1="431.0" x2="1288.0" y2="442.0" stroke="#2EA46A" stroke-width="1.3"/>
+<line x1="1288.0" y1="431.0" x2="1294.0" y2="442.0" stroke="#2EA46A" stroke-width="1.3"/>
+<rect x="679.2" y="485.0" width="515.5" height="17.0" fill="#FAFBFC" rx="8"/>
+<text x="937.0" y="497.0" font-family="Helvetica" font-size="9" fill="#2EA46A" font-style="italic" text-anchor="middle">checked FIRST — an allowlist hit short-circuits every blocklist and model (FEED-07); logged as reason_code='allowlist'</text>
+<rect x="40.0" y="847.0" width="1533.0" height="92.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="56.0" y="871.0" font-family="Helvetica" font-size="9" fill="#5A6472" font-weight="bold">NOTATION</text>
+<text x="56.0" y="891.0" font-family="Courier" font-size="8.5" fill="#F0523D" font-weight="bold">PK</text>
+<text x="76.0" y="891.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">primary key</text>
+<text x="160.0" y="891.0" font-family="Courier" font-size="8.5" fill="#3D7BEA" font-weight="bold">FK</text>
+<text x="180.0" y="891.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">foreign key</text>
+<text x="264.0" y="891.0" font-family="Courier" font-size="8.5" fill="#7A5AF0" font-weight="bold">PF</text>
+<text x="284.0" y="891.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">part of composite PK and a FK</text>
+<line x1="486.0" y1="888.0" x2="497.0" y2="882.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="486.0" y1="888.0" x2="497.0" y2="888.0" stroke="#5A6472" stroke-width="1.3"/>
+<line x1="486.0" y1="888.0" x2="497.0" y2="894.0" stroke="#5A6472" stroke-width="1.3"/>
+<text x="510.0" y="891.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">“many” end</text>
+<line x1="600.0" y1="881.0" x2="600.0" y2="895.0" stroke="#5A6472" stroke-width="1.3"/>
+<text x="610.0" y="891.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">“one” end</text>
+<line x1="690.0" y1="888.0" x2="718.0" y2="888.0" stroke="#2EA46A" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="726.0" y="891.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">evaluation-order constraint, not a foreign key</text>
+<text x="56.0" y="917.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Design notes:  (1) domain_reversed turns “block every subdomain of X” into an indexed prefix scan instead of a table scan — the key to meeting NFR-01.  (2) Expired indicators are deactivated, never deleted, so a past block stays explainable.  (3) indicator_source keeps provenance, so deduplication never loses the question “which feed said so?”.</text>
+</svg>

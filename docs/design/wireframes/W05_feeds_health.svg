@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect x="0.0" y="0.0" width="1400.0" height="900.0" fill="#F1F4F7"/>
+<rect x="0.0" y="0.0" width="1400.0" height="54.0" fill="#FFFFFF"/>
+<line x1="0.0" y1="54.0" x2="1400.0" y2="54.0" stroke="#D8DEE6" stroke-width="1.0"/>
+<rect x="24.0" y="17.0" width="20.0" height="20.0" fill="#0FA3A3" rx="5"/>
+<text x="30.0" y="32.0" font-family="Helvetica" font-size="12" fill="#FFFFFF" font-weight="bold">D</text>
+<text x="54.0" y="32.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">DNS Filtering Service</text>
+<text x="300.0" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Overview</text>
+<text x="379.6" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Query Log</text>
+<text x="463.3" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Indicators</text>
+<text x="545.0" y="32.0" font-family="Helvetica" font-size="11.5" fill="#0FA3A3" font-weight="bold">Feeds</text>
+<rect x="545.0" y="42.0" width="32.2" height="2.5" fill="#0FA3A3"/>
+<text x="607.2" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Passive Analysis</text>
+<text x="1376.0" y="32.0" font-family="Helvetica" font-size="11" fill="#5A6472" text-anchor="end">analyst@sviit</text>
+<circle cx="1284.0" cy="27.0" r="10.0" fill="#E8ECF1" stroke="#D8DEE6" stroke-width="1.0"/>
+<text x="24.0" y="88.0" font-family="Helvetica" font-size="20" fill="#1E2A3A" font-weight="bold">Threat Intelligence Feeds</text>
+<text x="24.0" y="108.0" font-family="Helvetica" font-size="11" fill="#5A6472">Where the indicators come from, when they last refreshed, and what failed.</text>
+<rect x="1226.0" y="84.0" width="150.0" height="32.0" fill="#0FA3A3" rx="5"/>
+<text x="1301.0" y="104.0" font-family="Helvetica" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Refresh all feeds</text>
+<rect x="24.0" y="134.0" width="440.0" height="136.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<circle cx="46.0" cy="160.0" r="5.0" fill="#2EA46A"/>
+<text x="60.0" y="164.0" font-family="Helvetica" font-size="12.5" fill="#1E2A3A" font-weight="bold">public-domain-blocklist</text>
+<rect x="399.1" y="151.0" width="48.9" height="18.0" fill="#2EA46A" rx="9.0" fill-opacity="0.16"/>
+<rect x="399.1" y="151.0" width="48.9" height="18.0" fill="none" stroke="#2EA46A" stroke-width="1.0" rx="9.0"/>
+<text x="423.6" y="163.5" font-family="Helvetica" font-size="9.5" fill="#2EA46A" font-weight="bold" text-anchor="middle">Healthy</text>
+<text x="46.0" y="186.0" font-family="Helvetica" font-size="10" fill="#5A6472">Domain list (HTTPS)</text>
+<line x1="40.0" y1="196.0" x2="448.0" y2="196.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="46.0" y="216.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Indicators</text>
+<text x="442.0" y="216.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold" text-anchor="end">1,106,420</text>
+<text x="46.0" y="235.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Last sync</text>
+<text x="442.0" y="235.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">2026-10-06 06:00  (4 min ago)</text>
+<text x="46.0" y="254.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Schedule</text>
+<text x="442.0" y="254.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">every 6 h</text>
+<rect x="480.0" y="134.0" width="440.0" height="136.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<circle cx="502.0" cy="160.0" r="5.0" fill="#2EA46A"/>
+<text x="516.0" y="164.0" font-family="Helvetica" font-size="12.5" fill="#1E2A3A" font-weight="bold">taxii-collection</text>
+<rect x="855.1" y="151.0" width="48.9" height="18.0" fill="#2EA46A" rx="9.0" fill-opacity="0.16"/>
+<rect x="855.1" y="151.0" width="48.9" height="18.0" fill="none" stroke="#2EA46A" stroke-width="1.0" rx="9.0"/>
+<text x="879.6" y="163.5" font-family="Helvetica" font-size="9.5" fill="#2EA46A" font-weight="bold" text-anchor="middle">Healthy</text>
+<text x="502.0" y="186.0" font-family="Helvetica" font-size="10" fill="#5A6472">STIX 2.1 / TAXII 2.1</text>
+<line x1="496.0" y1="196.0" x2="904.0" y2="196.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="502.0" y="216.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Indicators</text>
+<text x="898.0" y="216.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold" text-anchor="end">112,884</text>
+<text x="502.0" y="235.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Last sync</text>
+<text x="898.0" y="235.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">2026-10-06 06:15  (19 min ago)</text>
+<text x="502.0" y="254.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Schedule</text>
+<text x="898.0" y="254.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">every 1 h</text>
+<rect x="936.0" y="134.0" width="440.0" height="136.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<circle cx="958.0" cy="160.0" r="5.0" fill="#2EA46A"/>
+<text x="972.0" y="164.0" font-family="Helvetica" font-size="12.5" fill="#1E2A3A" font-weight="bold">phishing-feed</text>
+<rect x="1311.1" y="151.0" width="48.9" height="18.0" fill="#2EA46A" rx="9.0" fill-opacity="0.16"/>
+<rect x="1311.1" y="151.0" width="48.9" height="18.0" fill="none" stroke="#2EA46A" stroke-width="1.0" rx="9.0"/>
+<text x="1335.6" y="163.5" font-family="Helvetica" font-size="9.5" fill="#2EA46A" font-weight="bold" text-anchor="middle">Healthy</text>
+<text x="958.0" y="186.0" font-family="Helvetica" font-size="10" fill="#5A6472">CSV over HTTPS</text>
+<line x1="952.0" y1="196.0" x2="1360.0" y2="196.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="958.0" y="216.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Indicators</text>
+<text x="1354.0" y="216.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold" text-anchor="end">58,201</text>
+<text x="958.0" y="235.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Last sync</text>
+<text x="1354.0" y="235.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">2026-10-06 06:00  (4 min ago)</text>
+<text x="958.0" y="254.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Schedule</text>
+<text x="1354.0" y="254.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">every 6 h</text>
+<rect x="24.0" y="286.0" width="440.0" height="136.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<circle cx="46.0" cy="312.0" r="5.0" fill="#2EA46A"/>
+<text x="60.0" y="316.0" font-family="Helvetica" font-size="12.5" fill="#1E2A3A" font-weight="bold">malware-domains</text>
+<rect x="399.1" y="303.0" width="48.9" height="18.0" fill="#2EA46A" rx="9.0" fill-opacity="0.16"/>
+<rect x="399.1" y="303.0" width="48.9" height="18.0" fill="none" stroke="#2EA46A" stroke-width="1.0" rx="9.0"/>
+<text x="423.6" y="315.5" font-family="Helvetica" font-size="9.5" fill="#2EA46A" font-weight="bold" text-anchor="middle">Healthy</text>
+<text x="46.0" y="338.0" font-family="Helvetica" font-size="10" fill="#5A6472">Hosts file</text>
+<line x1="40.0" y1="348.0" x2="448.0" y2="348.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="46.0" y="368.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Indicators</text>
+<text x="442.0" y="368.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold" text-anchor="end">7,012</text>
+<text x="46.0" y="387.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Last sync</text>
+<text x="442.0" y="387.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">2026-10-06 00:00  (6 h ago)</text>
+<text x="46.0" y="406.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Schedule</text>
+<text x="442.0" y="406.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">every 24 h</text>
+<rect x="480.0" y="286.0" width="440.0" height="136.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<circle cx="502.0" cy="312.0" r="5.0" fill="#F4B400"/>
+<text x="516.0" y="316.0" font-family="Helvetica" font-size="12.5" fill="#1E2A3A" font-weight="bold">c2-tracker</text>
+<rect x="848.2" y="303.0" width="55.8" height="18.0" fill="#F4B400" rx="9.0" fill-opacity="0.16"/>
+<rect x="848.2" y="303.0" width="55.8" height="18.0" fill="none" stroke="#F4B400" stroke-width="1.0" rx="9.0"/>
+<text x="876.1" y="315.5" font-family="Helvetica" font-size="9.5" fill="#F4B400" font-weight="bold" text-anchor="middle">Degraded</text>
+<text x="502.0" y="338.0" font-family="Helvetica" font-size="10" fill="#5A6472">STIX 2.1 / TAXII 2.1</text>
+<line x1="496.0" y1="348.0" x2="904.0" y2="348.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="502.0" y="368.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Indicators</text>
+<text x="898.0" y="368.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold" text-anchor="end">198</text>
+<text x="502.0" y="387.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Last sync</text>
+<text x="898.0" y="387.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">2026-10-05 18:15  (12 h ago)</text>
+<text x="502.0" y="406.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Schedule</text>
+<text x="898.0" y="406.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">every 1 h</text>
+<rect x="936.0" y="286.0" width="440.0" height="136.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<circle cx="958.0" cy="312.0" r="5.0" fill="#2EA46A"/>
+<text x="972.0" y="316.0" font-family="Helvetica" font-size="12.5" fill="#1E2A3A" font-weight="bold">local-manual</text>
+<rect x="1311.1" y="303.0" width="48.9" height="18.0" fill="#2EA46A" rx="9.0" fill-opacity="0.16"/>
+<rect x="1311.1" y="303.0" width="48.9" height="18.0" fill="none" stroke="#2EA46A" stroke-width="1.0" rx="9.0"/>
+<text x="1335.6" y="315.5" font-family="Helvetica" font-size="9.5" fill="#2EA46A" font-weight="bold" text-anchor="middle">Healthy</text>
+<text x="958.0" y="338.0" font-family="Helvetica" font-size="10" fill="#5A6472">Analyst entries</text>
+<line x1="952.0" y1="348.0" x2="1360.0" y2="348.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="958.0" y="368.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Indicators</text>
+<text x="1354.0" y="368.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold" text-anchor="end">56</text>
+<text x="958.0" y="387.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Last sync</text>
+<text x="1354.0" y="387.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">2026-10-03 11:02  (3 d ago)</text>
+<text x="958.0" y="406.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Schedule</text>
+<text x="1354.0" y="406.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" text-anchor="end">manual</text>
+<rect x="24.0" y="444.0" width="1352.0" height="56.0" fill="#F4B400" rx="8" fill-opacity="0.12"/>
+<rect x="24.0" y="444.0" width="1352.0" height="56.0" fill="none" stroke="#F4B400" stroke-width="1.0" rx="8"/>
+<circle cx="52.0" cy="472.0" r="9.0" fill="none" stroke="#F4B400" stroke-width="2"/>
+<text x="52.0" y="476.0" font-family="Helvetica" font-size="12" fill="#F4B400" font-weight="bold" text-anchor="middle">!</text>
+<text x="74.0" y="468.0" font-family="Helvetica" font-size="11.5" fill="#1E2A3A" font-weight="bold">c2-tracker is degraded — last 4 polls failed (HTTP 503 from TAXII server).</text>
+<text x="74.0" y="486.0" font-family="Helvetica" font-size="10" fill="#5A6472">The last good snapshot (198 indicators, 2026-10-05 18:15) is still being served. Lookups are unaffected.</text>
+<rect x="1236.0" y="458.0" width="124.0" height="28.0" fill="#FFFFFF" stroke="#F4B400" stroke-width="1.0" rx="5"/>
+<text x="1298.0" y="476.0" font-family="Helvetica" font-size="11" fill="#F4B400" font-weight="bold" text-anchor="middle">Retry now</text>
+<rect x="24.0" y="518.0" width="1352.0" height="308.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="40.0" y="544.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">Feed synchronisation history</text>
+<text x="40.0" y="561.0" font-family="Helvetica" font-size="10" fill="#5A6472">Audit trail of every refresh attempt</text>
+<rect x="1289.2" y="532.0" width="70.8" height="24.0" fill="none" stroke="#0FA3A3" stroke-width="1.0" rx="5"/>
+<text x="1324.6" y="548.0" font-family="Helvetica" font-size="10.5" fill="#0FA3A3" font-weight="bold" text-anchor="middle">Export log</text>
+<rect x="25.0" y="574.0" width="1350.0" height="30.0" fill="#F5F7FA" rx="0"/>
+<line x1="25.0" y1="604.0" x2="1375.0" y2="604.0" stroke="#D8DEE6" stroke-width="1.0"/>
+<text x="37.0" y="594.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">RUN</text>
+<text x="107.0" y="594.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">FEED</text>
+<text x="327.0" y="594.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">STARTED</text>
+<text x="548.0" y="594.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold" text-anchor="end">DURATION</text>
+<text x="633.0" y="594.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold" text-anchor="end">ADDED</text>
+<text x="723.0" y="594.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold" text-anchor="end">UPDATED</text>
+<text x="813.0" y="594.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold" text-anchor="end">EXPIRED</text>
+<text x="837.0" y="594.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">STATUS</text>
+<text x="947.0" y="594.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">DETAIL</text>
+<text x="37.0" y="624.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">#2418</text>
+<text x="107.0" y="624.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">public-domain-blocklist</text>
+<text x="327.0" y="624.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">06:00:02</text>
+<text x="548.0" y="624.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">41 s</text>
+<text x="633.0" y="624.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">1,204</text>
+<text x="723.0" y="624.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">88,410</text>
+<text x="813.0" y="624.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">3,902</text>
+<text x="837.0" y="624.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Success</text>
+<text x="947.0" y="624.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">304 Not Modified on 2 of 3 shards</text>
+<line x1="25.0" y1="637.0" x2="1375.0" y2="637.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="637.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="657.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">#2417</text>
+<text x="107.0" y="657.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">phishing-feed</text>
+<text x="327.0" y="657.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">06:00:01</text>
+<text x="548.0" y="657.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">6 s</text>
+<text x="633.0" y="657.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">312</text>
+<text x="723.0" y="657.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">4,118</text>
+<text x="813.0" y="657.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">801</text>
+<text x="837.0" y="657.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Success</text>
+<text x="947.0" y="657.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">—</text>
+<line x1="25.0" y1="670.0" x2="1375.0" y2="670.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="690.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">#2416</text>
+<text x="107.0" y="690.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">taxii-collection</text>
+<text x="327.0" y="690.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">06:15:00</text>
+<text x="548.0" y="690.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">12 s</text>
+<text x="633.0" y="690.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">96</text>
+<text x="723.0" y="690.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">1,044</text>
+<text x="813.0" y="690.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">210</text>
+<text x="837.0" y="690.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Success</text>
+<text x="947.0" y="690.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">added_after=2026-10-06T05:15Z · 3 pages</text>
+<line x1="25.0" y1="703.0" x2="1375.0" y2="703.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="703.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="723.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">#2415</text>
+<text x="107.0" y="723.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">c2-tracker</text>
+<text x="327.0" y="723.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">06:15:00</text>
+<text x="548.0" y="723.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">30 s</text>
+<text x="633.0" y="723.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0</text>
+<text x="723.0" y="723.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0</text>
+<text x="813.0" y="723.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0</text>
+<text x="837.0" y="723.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">Failed</text>
+<text x="947.0" y="723.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">HTTP 503 after 3 retries — last good snapshot retained</text>
+<line x1="25.0" y1="736.0" x2="1375.0" y2="736.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="756.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">#2414</text>
+<text x="107.0" y="756.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">c2-tracker</text>
+<text x="327.0" y="756.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">05:15:00</text>
+<text x="548.0" y="756.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">30 s</text>
+<text x="633.0" y="756.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0</text>
+<text x="723.0" y="756.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0</text>
+<text x="813.0" y="756.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0</text>
+<text x="837.0" y="756.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">Failed</text>
+<text x="947.0" y="756.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">HTTP 503 after 3 retries — last good snapshot retained</text>
+<line x1="25.0" y1="769.0" x2="1375.0" y2="769.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="769.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="789.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">#2413</text>
+<text x="107.0" y="789.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">malware-domains</text>
+<text x="327.0" y="789.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">00:00:03</text>
+<text x="548.0" y="789.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">3 s</text>
+<text x="633.0" y="789.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">18</text>
+<text x="723.0" y="789.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">6,994</text>
+<text x="813.0" y="789.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">122</text>
+<text x="837.0" y="789.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Success</text>
+<text x="947.0" y="789.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">—</text>
+<line x1="25.0" y1="802.0" x2="1375.0" y2="802.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="822.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">#2412</text>
+<text x="107.0" y="822.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">taxii-collection</text>
+<text x="327.0" y="822.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">05:15:00</text>
+<text x="548.0" y="822.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">11 s</text>
+<text x="633.0" y="822.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">74</text>
+<text x="723.0" y="822.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">988</text>
+<text x="813.0" y="822.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">187</text>
+<text x="837.0" y="822.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Success</text>
+<text x="947.0" y="822.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">added_after=2026-10-06T04:15Z · 2 pages</text>
+<line x1="24.0" y1="848.0" x2="1376.0" y2="848.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="24.0" y="868.0" font-family="Helvetica" font-size="9.5" fill="#8A94A2" font-weight="bold">Wireframe W-05 — Feed health and synchronisation audit</text>
+<text x="1376.0" y="868.0" font-family="Helvetica" font-size="9.5" fill="#8A94A2" text-anchor="end">DNS Filtering Service · PLAN-W09-G (DNSF-2) · illustrative fixture data, not measured results</text>
+</svg>

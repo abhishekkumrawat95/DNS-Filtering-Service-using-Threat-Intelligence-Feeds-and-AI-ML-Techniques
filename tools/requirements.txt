@@ -1,0 +1,20 @@
+# Build dependencies for the document and figure generators in tools/.
+#
+#   python3 -m venv .venv
+#   .venv/bin/pip install -r tools/requirements.txt
+#   .venv/bin/python tools/build_all.py
+#
+# These are authoring-time tools only. They are NOT runtime dependencies of
+# the DNS Filtering Service, which has no implementation code yet (SRS L1).
+
+python-docx>=1.1.0      # SRS .docx writer            (build_srs.py)
+python-pptx>=0.6.23     # Presentation II .pptx       (build_presentation2.py)
+svglib>=1.5.1           # SVG -> ReportLab drawing    (svgkit.py)
+reportlab>=4.0.0        # drawing -> PDF              (svgkit.py)
+pymupdf>=1.24.0         # PDF -> PNG raster           (svgkit.py)
+pillow>=10.0.0          # image sizing + slide preview (preview_pptx.py)
+
+# Note on rasterising: cairosvg / reportlab.graphics.renderPM are deliberately
+# NOT used. Both need a native cairo library that is not available in the
+# build environment used for this project, so the SVG -> PDF -> PNG route
+# above is the supported one.

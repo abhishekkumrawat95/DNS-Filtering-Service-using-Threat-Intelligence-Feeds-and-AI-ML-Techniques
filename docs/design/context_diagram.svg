@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="760" viewBox="0 0 1520 760">
+<rect x="0.0" y="0.0" width="1520.0" height="760.0" fill="#FAFBFC"/>
+<text x="40.0" y="44.0" font-family="Helvetica" font-size="18" fill="#1E2A3A" font-weight="bold">System Context and Conceptual Architecture</text>
+<text x="40.0" y="66.0" font-family="Helvetica" font-size="10.5" fill="#5A6472">DNS Filtering Service  ·  DNSF-2 / PLAN-W09-G  ·  components shaded by owner  ·  v1.0 (draft for guide review)</text>
+<text x="40.0" y="108.0" font-family="Helvetica" font-size="9" fill="#8A94A2" font-weight="bold">QUERY PATH</text>
+<rect x="40.0" y="120.0" width="150.0" height="112.0" fill="#8A94A2" rx="10" fill-opacity="0.08"/>
+<rect x="40.0" y="120.0" width="150.0" height="112.0" fill="none" stroke="#8A94A2" stroke-width="1.6" rx="10" stroke-dasharray="5 4"/>
+<text x="115.0" y="154.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold" text-anchor="middle">Clients</text>
+<text x="115.0" y="174.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" text-anchor="middle">laptops · phones</text>
+<text x="115.0" y="190.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" text-anchor="middle">IoT · servers</text>
+<text x="115.0" y="212.0" font-family="Helvetica" font-size="9" fill="#8A94A2" font-style="italic" text-anchor="middle">UDP · DoH · DTLS</text>
+<rect x="240.0" y="120.0" width="1080.0" height="112.0" fill="#3D7BEA" rx="10" fill-opacity="0.05"/>
+<rect x="240.0" y="120.0" width="1080.0" height="112.0" fill="none" stroke="#3D7BEA" stroke-width="1.6" rx="10"/>
+<text x="254.0" y="140.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">DNS resolver — query pipeline</text>
+<rect x="1202.0" y="128.0" width="75.1" height="15.0" fill="#3D7BEA" rx="7.5"/>
+<text x="1239.6" y="139.0" font-family="Helvetica" font-size="8" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Saksham Pathak</text>
+<rect x="256.0" y="154.0" width="253.0" height="62.0" fill="#FFFFFF" rx="7"/>
+<rect x="256.0" y="154.0" width="253.0" height="62.0" fill="none" stroke="#3D7BEA" stroke-width="1.2" rx="7"/>
+<rect x="256.0" y="154.0" width="4.0" height="62.0" fill="#3D7BEA" rx="2"/>
+<text x="270.0" y="179.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">1  Cache</text>
+<text x="270.0" y="197.0" font-family="Helvetica" font-size="9" fill="#5A6472">answer if seen recently</text>
+<line x1="510.0" y1="185.0" x2="519.0" y2="185.0" stroke="#5A6472" stroke-width="1.4"/>
+<line x1="519.0" y1="185.0" x2="513.3" y2="189.1" stroke="#5A6472" stroke-width="1.4"/>
+<line x1="519.0" y1="185.0" x2="513.3" y2="180.9" stroke="#5A6472" stroke-width="1.4"/>
+<rect x="521.0" y="154.0" width="253.0" height="62.0" fill="#FFFFFF" rx="7"/>
+<rect x="521.0" y="154.0" width="253.0" height="62.0" fill="none" stroke="#0FA3A3" stroke-width="1.8" rx="7"/>
+<rect x="521.0" y="154.0" width="4.0" height="62.0" fill="#0FA3A3" rx="2"/>
+<text x="535.0" y="179.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">2  Allowlist + feed lookup</text>
+<text x="535.0" y="197.0" font-family="Helvetica" font-size="9" fill="#5A6472">known-good / known-bad</text>
+<line x1="775.0" y1="185.0" x2="784.0" y2="185.0" stroke="#5A6472" stroke-width="1.4"/>
+<line x1="784.0" y1="185.0" x2="778.3" y2="189.1" stroke="#5A6472" stroke-width="1.4"/>
+<line x1="784.0" y1="185.0" x2="778.3" y2="180.9" stroke="#5A6472" stroke-width="1.4"/>
+<rect x="786.0" y="154.0" width="253.0" height="62.0" fill="#FFFFFF" rx="7"/>
+<rect x="786.0" y="154.0" width="253.0" height="62.0" fill="none" stroke="#7A5AF0" stroke-width="1.2" rx="7"/>
+<rect x="786.0" y="154.0" width="4.0" height="62.0" fill="#7A5AF0" rx="2"/>
+<text x="800.0" y="179.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">3  DGA + tunnel models</text>
+<text x="800.0" y="197.0" font-family="Helvetica" font-size="9" fill="#5A6472">unknown threats</text>
+<line x1="1040.0" y1="185.0" x2="1049.0" y2="185.0" stroke="#5A6472" stroke-width="1.4"/>
+<line x1="1049.0" y1="185.0" x2="1043.3" y2="189.1" stroke="#5A6472" stroke-width="1.4"/>
+<line x1="1049.0" y1="185.0" x2="1043.3" y2="180.9" stroke="#5A6472" stroke-width="1.4"/>
+<rect x="1051.0" y="154.0" width="253.0" height="62.0" fill="#FFFFFF" rx="7"/>
+<rect x="1051.0" y="154.0" width="253.0" height="62.0" fill="none" stroke="#3D7BEA" stroke-width="1.2" rx="7"/>
+<rect x="1051.0" y="154.0" width="4.0" height="62.0" fill="#3D7BEA" rx="2"/>
+<text x="1065.0" y="179.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">4  Forward &amp; cache</text>
+<text x="1065.0" y="197.0" font-family="Helvetica" font-size="9" fill="#5A6472">resolve clean names</text>
+<rect x="1370.0" y="120.0" width="110.0" height="112.0" fill="#8A94A2" rx="10" fill-opacity="0.08"/>
+<rect x="1370.0" y="120.0" width="110.0" height="112.0" fill="none" stroke="#8A94A2" stroke-width="1.6" rx="10" stroke-dasharray="5 4"/>
+<text x="1425.0" y="164.0" font-family="Helvetica" font-size="12" fill="#1E2A3A" font-weight="bold" text-anchor="middle">Upstream</text>
+<text x="1425.0" y="182.0" font-family="Helvetica" font-size="12" fill="#1E2A3A" font-weight="bold" text-anchor="middle">resolver</text>
+<line x1="190.0" y1="176.0" x2="236.0" y2="176.0" stroke="#5A6472" stroke-width="1.8"/>
+<line x1="236.0" y1="176.0" x2="230.3" y2="180.1" stroke="#5A6472" stroke-width="1.8"/>
+<line x1="236.0" y1="176.0" x2="230.3" y2="171.9" stroke="#5A6472" stroke-width="1.8"/>
+<line x1="1320.0" y1="176.0" x2="1366.0" y2="176.0" stroke="#5A6472" stroke-width="1.8"/>
+<line x1="1366.0" y1="176.0" x2="1360.3" y2="180.1" stroke="#5A6472" stroke-width="1.8"/>
+<line x1="1366.0" y1="176.0" x2="1360.3" y2="171.9" stroke="#5A6472" stroke-width="1.8"/>
+<text x="215.0" y="166.0" font-family="Helvetica" font-size="9" fill="#5A6472" text-anchor="middle">query</text>
+<text x="1345.0" y="166.0" font-family="Helvetica" font-size="9" fill="#5A6472" text-anchor="middle">if clean</text>
+<text x="40.0" y="288.0" font-family="Helvetica" font-size="9" fill="#0FA3A3" font-weight="bold">SPECIFIED BY THIS SRS</text>
+<rect x="240.0" y="300.0" width="430.0" height="168.0" fill="#0FA3A3" rx="10" fill-opacity="0.1"/>
+<rect x="240.0" y="300.0" width="430.0" height="168.0" fill="none" stroke="#0FA3A3" stroke-width="1.6" rx="10"/>
+<text x="254.0" y="324.0" font-family="Helvetica" font-size="12" fill="#1E2A3A" font-weight="bold">Threat Intelligence Feed subsystem</text>
+<rect x="562.0" y="311.0" width="60.3" height="15.0" fill="#0FA3A3" rx="7.5"/>
+<text x="592.2" y="322.0" font-family="Helvetica" font-size="8" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Gayatri Patil</text>
+<rect x="254.0" y="342.0" width="402.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="262.0" y="357.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">Scheduler + conditional fetch</text>
+<text x="648.0" y="357.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">FEED-08, FEED-10</text>
+<rect x="254.0" y="367.0" width="402.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="262.0" y="382.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">Parsers: list · hosts · CSV · STIX</text>
+<text x="648.0" y="382.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">FEED-02</text>
+<rect x="254.0" y="392.0" width="402.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="262.0" y="407.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">Normalise → dedupe → provenance</text>
+<text x="648.0" y="407.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">FEED-03, FEED-04</text>
+<rect x="254.0" y="417.0" width="402.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="262.0" y="432.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">TAXII 2.1 client (added_after, paging)</text>
+<text x="648.0" y="432.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">FEED-09</text>
+<rect x="254.0" y="442.0" width="402.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="262.0" y="457.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">Expiry + allowlist precedence</text>
+<text x="648.0" y="457.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">FEED-06, FEED-07</text>
+<rect x="710.0" y="300.0" width="250.0" height="168.0" fill="#0FA3A3" rx="10" fill-opacity="0.1"/>
+<rect x="710.0" y="300.0" width="250.0" height="168.0" fill="none" stroke="#0FA3A3" stroke-width="1.6" rx="10"/>
+<text x="835.0" y="324.0" font-family="Helvetica" font-size="12" fill="#1E2A3A" font-weight="bold" text-anchor="middle">Store</text>
+<rect x="724.0" y="340.0" width="222.0" height="21.0" fill="#FFFFFF" rx="4"/>
+<rect x="724.0" y="340.0" width="3.5" height="21.0" fill="#0FA3A3" rx="2"/>
+<text x="734.0" y="354.5" font-family="Helvetica" font-size="9" fill="#1E2A3A">indicator  +  provenance</text>
+<rect x="724.0" y="364.0" width="222.0" height="21.0" fill="#FFFFFF" rx="4"/>
+<rect x="724.0" y="364.0" width="3.5" height="21.0" fill="#2EA46A" rx="2"/>
+<text x="734.0" y="378.5" font-family="Helvetica" font-size="9" fill="#1E2A3A">allowlist_entry</text>
+<rect x="724.0" y="388.0" width="222.0" height="21.0" fill="#FFFFFF" rx="4"/>
+<rect x="724.0" y="388.0" width="3.5" height="21.0" fill="#3D7BEA" rx="2"/>
+<text x="734.0" y="402.5" font-family="Helvetica" font-size="9" fill="#1E2A3A">query_log</text>
+<rect x="724.0" y="412.0" width="222.0" height="21.0" fill="#FFFFFF" rx="4"/>
+<rect x="724.0" y="412.0" width="3.5" height="21.0" fill="#0FA3A3" rx="2"/>
+<text x="734.0" y="426.5" font-family="Helvetica" font-size="9" fill="#1E2A3A">feed_sync_run</text>
+<rect x="724.0" y="436.0" width="222.0" height="21.0" fill="#FFFFFF" rx="4"/>
+<rect x="724.0" y="436.0" width="3.5" height="21.0" fill="#7A5AF0" rx="2"/>
+<text x="734.0" y="450.5" font-family="Helvetica" font-size="9" fill="#1E2A3A">passive_run / finding</text>
+<rect x="1000.0" y="300.0" width="320.0" height="168.0" fill="#0FA3A3" rx="10" fill-opacity="0.1"/>
+<rect x="1000.0" y="300.0" width="320.0" height="168.0" fill="none" stroke="#0FA3A3" stroke-width="1.6" rx="10"/>
+<text x="1014.0" y="324.0" font-family="Helvetica" font-size="12" fill="#1E2A3A" font-weight="bold">Monitoring Dashboard</text>
+<rect x="1212.0" y="311.0" width="60.3" height="15.0" fill="#0FA3A3" rx="7.5"/>
+<text x="1242.2" y="322.0" font-family="Helvetica" font-size="8" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Gayatri Patil</text>
+<rect x="1014.0" y="342.0" width="292.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="1022.0" y="357.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">Overview + statistics</text>
+<text x="1298.0" y="357.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">DASH-03</text>
+<rect x="1014.0" y="367.0" width="292.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="1022.0" y="382.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">Query log + filters</text>
+<text x="1298.0" y="382.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">DASH-01/02</text>
+<rect x="1014.0" y="392.0" width="292.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="1022.0" y="407.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">Source-IP attribution</text>
+<text x="1298.0" y="407.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">DASH-04</text>
+<rect x="1014.0" y="417.0" width="292.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="1022.0" y="432.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">Indicators + feed health</text>
+<text x="1298.0" y="432.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">DASH-05/06</text>
+<rect x="1014.0" y="442.0" width="292.0" height="22.0" fill="#FFFFFF" rx="4"/>
+<text x="1022.0" y="457.0" font-family="Helvetica" font-size="9.5" fill="#1E2A3A">Passive analysis results</text>
+<text x="1298.0" y="457.0" font-family="Helvetica" font-size="8.5" fill="#0FA3A3" font-weight="bold" text-anchor="end">DASH-08</text>
+<line x1="647.5" y1="298.0" x2="647.5" y2="236.0" stroke="#0FA3A3" stroke-width="2.0"/>
+<line x1="647.5" y1="236.0" x2="651.6" y2="241.7" stroke="#0FA3A3" stroke-width="2.0"/>
+<line x1="647.5" y1="236.0" x2="643.4" y2="241.7" stroke="#0FA3A3" stroke-width="2.0"/>
+<text x="657.5" y="270.0" font-family="Helvetica" font-size="9" fill="#0FA3A3" font-style="italic">IF-1  lookup(domain) → decision   (in-process, no network I/O)</text>
+<line x1="1177.5" y1="236.0" x2="1177.5" y2="298.0" stroke="#3D7BEA" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="1177.5" y1="298.0" x2="1173.4" y2="292.3" stroke="#3D7BEA" stroke-width="1.8"/>
+<line x1="1177.5" y1="298.0" x2="1181.6" y2="292.3" stroke="#3D7BEA" stroke-width="1.8"/>
+<text x="1187.5" y="270.0" font-family="Helvetica" font-size="9" fill="#3D7BEA" font-style="italic">IF-2  one query_log row per decision</text>
+<line x1="672.0" y1="384.0" x2="706.0" y2="384.0" stroke="#0FA3A3" stroke-width="1.8"/>
+<line x1="706.0" y1="384.0" x2="700.3" y2="388.1" stroke="#0FA3A3" stroke-width="1.8"/>
+<line x1="706.0" y1="384.0" x2="700.3" y2="379.9" stroke="#0FA3A3" stroke-width="1.8"/>
+<text x="690.0" y="375.0" font-family="Helvetica" font-size="9" fill="#5A6472" text-anchor="middle">writes</text>
+<line x1="962.0" y1="384.0" x2="996.0" y2="384.0" stroke="#0FA3A3" stroke-width="1.8"/>
+<line x1="996.0" y1="384.0" x2="990.3" y2="388.1" stroke="#0FA3A3" stroke-width="1.8"/>
+<line x1="996.0" y1="384.0" x2="990.3" y2="379.9" stroke="#0FA3A3" stroke-width="1.8"/>
+<text x="980.0" y="375.0" font-family="Helvetica" font-size="9" fill="#5A6472" text-anchor="middle">reads</text>
+<text x="40.0" y="524.0" font-family="Helvetica" font-size="9" fill="#8A94A2" font-weight="bold">EXTERNAL INPUTS</text>
+<rect x="240.0" y="536.0" width="430.0" height="104.0" fill="#8A94A2" rx="10" fill-opacity="0.08"/>
+<rect x="240.0" y="536.0" width="430.0" height="104.0" fill="none" stroke="#8A94A2" stroke-width="1.6" rx="10" stroke-dasharray="5 4"/>
+<text x="254.0" y="558.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold">Threat-intelligence sources</text>
+<text x="254.0" y="580.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Domain blocklists over HTTPS  ·  hosts files  ·  CSV</text>
+<text x="254.0" y="598.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">TAXII 2.1 collections of STIX 2.1 indicators</text>
+<text x="254.0" y="622.0" font-family="Helvetica" font-size="9" fill="#F0523D" font-style="italic">Licence must be cleared before any source is enabled (FEED-13)</text>
+<line x1="455.0" y1="534.0" x2="455.0" y2="472.0" stroke="#5A6472" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="455.0" y1="472.0" x2="459.1" y2="477.7" stroke="#5A6472" stroke-width="1.8"/>
+<line x1="455.0" y1="472.0" x2="450.9" y2="477.7" stroke="#5A6472" stroke-width="1.8"/>
+<text x="465.0" y="506.0" font-family="Helvetica" font-size="9" fill="#5A6472" font-style="italic">IF-4 / IF-5  refresh</text>
+<rect x="710.0" y="536.0" width="250.0" height="104.0" fill="#7A5AF0" rx="10" fill-opacity="0.08"/>
+<rect x="710.0" y="536.0" width="250.0" height="104.0" fill="none" stroke="#7A5AF0" stroke-width="1.6" rx="10"/>
+<text x="835.0" y="560.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold" text-anchor="middle">Passive analyser</text>
+<text x="835.0" y="582.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" text-anchor="middle">PCAP  ·  Zeek dns.log TSV</text>
+<text x="835.0" y="602.0" font-family="Helvetica" font-size="9" fill="#5A6472" text-anchor="middle">reuses IF-1 and the same models</text>
+<text x="835.0" y="624.0" font-family="Helvetica" font-size="9" fill="#7A5AF0" font-style="italic" text-anchor="middle">offline — nothing is resolved</text>
+<line x1="835.0" y1="534.0" x2="835.0" y2="472.0" stroke="#7A5AF0" stroke-width="1.8"/>
+<line x1="835.0" y1="472.0" x2="839.1" y2="477.7" stroke="#7A5AF0" stroke-width="1.8"/>
+<line x1="835.0" y1="472.0" x2="830.9" y2="477.7" stroke="#7A5AF0" stroke-width="1.8"/>
+<text x="845.0" y="506.0" font-family="Helvetica" font-size="9" fill="#7A5AF0" font-style="italic">IF-6  findings</text>
+<rect x="1000.0" y="536.0" width="320.0" height="104.0" fill="#8A94A2" rx="10" fill-opacity="0.08"/>
+<rect x="1000.0" y="536.0" width="320.0" height="104.0" fill="none" stroke="#8A94A2" stroke-width="1.6" rx="10" stroke-dasharray="5 4"/>
+<text x="1160.0" y="560.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold" text-anchor="middle">Security analyst / administrator</text>
+<text x="1160.0" y="582.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" text-anchor="middle">investigates blocks · traces infected hosts</text>
+<text x="1160.0" y="600.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" text-anchor="middle">manages the allowlist · reviews feed health</text>
+<text x="1160.0" y="622.0" font-family="Helvetica" font-size="9" fill="#8A94A2" font-style="italic" text-anchor="middle">read-only unless authenticated (DASH-12)</text>
+<line x1="1160.0" y1="534.0" x2="1160.0" y2="472.0" stroke="#5A6472" stroke-width="1.8"/>
+<line x1="1160.0" y1="472.0" x2="1164.1" y2="477.7" stroke="#5A6472" stroke-width="1.8"/>
+<line x1="1160.0" y1="472.0" x2="1155.9" y2="477.7" stroke="#5A6472" stroke-width="1.8"/>
+<rect x="40.0" y="668.0" width="1440.0" height="62.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="56.0" y="690.0" font-family="Helvetica" font-size="9" fill="#5A6472" font-weight="bold">OWNERSHIP</text>
+<rect x="56.0" y="702.0" width="12.0" height="12.0" fill="#0FA3A3" rx="3" fill-opacity="0.25"/>
+<rect x="56.0" y="702.0" width="12.0" height="12.0" fill="none" stroke="#0FA3A3" stroke-width="1.0" rx="3"/>
+<text x="75.0" y="712.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Gayatri Patil — feed subsystem, store, dashboard (this SRS)</text>
+<rect x="361.7" y="702.0" width="12.0" height="12.0" fill="#3D7BEA" rx="3" fill-opacity="0.25"/>
+<rect x="361.7" y="702.0" width="12.0" height="12.0" fill="none" stroke="#3D7BEA" stroke-width="1.0" rx="3"/>
+<text x="380.7" y="712.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Saksham Pathak — resolver, transports, cache</text>
+<rect x="606.7" y="702.0" width="12.0" height="12.0" fill="#7A5AF0" rx="3" fill-opacity="0.25"/>
+<rect x="606.7" y="702.0" width="12.0" height="12.0" fill="none" stroke="#7A5AF0" stroke-width="1.0" rx="3"/>
+<text x="625.7" y="712.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">Abhishek Kumrawat — DGA and tunnelling models</text>
+<rect x="868.9" y="702.0" width="12.0" height="12.0" fill="#8A94A2" rx="3" fill-opacity="0.25"/>
+<rect x="868.9" y="702.0" width="12.0" height="12.0" fill="none" stroke="#8A94A2" stroke-width="1.0" rx="3"/>
+<text x="887.9" y="712.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">External / third party</text>
+<text x="56.0" y="726.0" font-family="Helvetica" font-size="1" fill="#1E2A3A"></text>
+</svg>
