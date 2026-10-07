@@ -292,19 +292,19 @@ NFRS = [
 TRACE = [
     ("Project requirement 2 — blacklists and threat-intelligence feeds with "
      "STIX/TAXII support",
-     "FEED-01 … FEED-14", "Synopsis §3; deck slides 9, 12",
+     "FEED-01 … FEED-14", "Synopsis §3; synopsis deck slides 9, 12",
      "Ref [10] arXiv:2406.13543 (STIX/TAXII)"),
     ("Project requirement 5 — allow benign domains to resolve",
-     "FEED-07, FEED-11", "Synopsis §3; deck slide 9", "—"),
+     "FEED-07, FEED-11", "Synopsis §3; synopsis deck slide 9", "—"),
     ("Project requirement 7 — scalable, average lookup under 100 ms",
-     "NFR-01, NFR-02, NFR-03", "Synopsis §6; deck slides 11, 18",
+     "NFR-01, NFR-02, NFR-03", "Synopsis §6; synopsis deck slides 11, 18",
      "Ref [6] arXiv:2512.09565 (0.041 ms/sample inference)"),
     ("Project requirement 9 — passive analysis of PCAP / Zeek TSV",
-     "DASH-08", "Synopsis §3; deck slide 13",
+     "DASH-08", "Synopsis §3; synopsis deck slide 13",
      "Ref [5] arXiv:2505.22220 (metadata-sequence analysis)"),
     ("Project requirement 10 — web interface showing malicious domains and the "
      "source IPs that generated those queries",
-     "DASH-01 … DASH-07, DASH-09 … DASH-12", "Synopsis §3; deck slides 9, 11, 17",
+     "DASH-01 … DASH-07, DASH-09 … DASH-12", "Synopsis §3; synopsis deck slides 9, 11, 17",
      "—"),
     ("Project requirements 1, 3, 4, 6, 8 — resolver, DGA/tunnelling models, "
      "transports, caching",
@@ -418,60 +418,62 @@ FEEDS_APPENDIX = [
 
 PRESENTATION_II = [
     ("1", "Title and team",
-     "Project title, group G-15, the three members with their lead roles, and the "
-     "guide. Open by saying plainly that this is a design presentation.",
-     "Deck slide 1"),
-    ("2", "Presentation roadmap",
-     "The eight sections, so the audience can place each slide.", "Deck slide 2"),
-    ("3", "Where we stand against the schedule",
-     "Schedule rows 1-6 with the artifact that evidences each. State that the "
-     "Presentation-II window has passed rather than implying it was met.",
-     "Academic schedule notice; §9 / L7"),
-    ("4", "System decomposition and ownership",
-     "The context diagram: five components, three owners, interfaces IF-1 to IF-6. "
-     "Make the point that IF-1 is in-process, so a lookup costs no network hop.",
-     "Appendix A, Figure A-1; §3.2"),
-    ("5-6", "Feed subsystem SRS",
-     "FEED-01 to FEED-14 across two slides. Expand FEED-03 normalisation, FEED-04 "
-     "provenance, FEED-07 allowlist precedence, FEED-09 TAXII and FEED-10 resilience.",
-     "§4.1"),
-    ("7-8", "Dashboard SRS",
-     "DASH-01 to DASH-12 across two slides, anchored on DASH-04 source-IP "
-     "attribution, which is project requirement 10 answered directly.",
-     "§4.2"),
-    ("9", "Conceptual design - storage",
-     "The ER diagram with the reversed-domain index as the one decision to defend "
-     "in the viva. Note that schema.sql executes but has never been populated.",
-     "Appendix A, Figure A-8; §6.2"),
-    ("10-12", "Conceptual design - dashboard",
-     "Wireframes W-01 overview, W-03 source-IP attribution and W-05 feed health, "
-     "each with the requirements it satisfies. Label the fixture data every time.",
-     "Appendix A, Figures A-2, A-4, A-6"),
-    ("13", "Non-functional targets",
-     "The four performance targets as headline figures plus the six constraints, "
-     "under a banner stating that nothing has been measured.",
-     "§5; limitation L2"),
-    ("14", "Progress of Paper I - status",
-     "Ten papers in four themes; what is done, in progress and not started. State "
-     "the arXiv-preprint caveat and the unverified-metrics caveat.",
-     "§1.4; limitation L10"),
-    ("15", "Progress of Paper I - comparison matrix",
-     "The draft matrix itself: all ten papers with reported results and where each "
-     "sits in the review. This is the actual Paper-I artifact, so show it.",
-     "§1.4; Presentation-I reference tables"),
-    ("16", "Risks, blockers and dependencies",
-     "L1 as the framing banner, then the four blockers L5, L6, L3, L4, then the "
-     "remaining limitations in brief.",
-     "§9"),
-    ("17", "Next two weeks and asks",
-     "Unblock the two contracts, PLAN-W10-G, PLAN-W11-G, Review-II. Close with "
-     "three explicit asks of the guide: sign the SRS, approve one feed source, "
-     "confirm the slot.",
-     "§9.1; task plan"),
-    ("18", "Thank you",
-     "Three-line recap: requirements specified, conceptual design done, Paper I "
-     "collected but not written. Nothing implemented.",
-     "Deck slide 18"),
+     "Project title, group G-15, the three members with their lead roles, and "
+     "the guide. Open by saying plainly that this is a design presentation: "
+     "nothing has been implemented, every performance number is a target, and "
+     "every dashboard figure is invented fixture data. Section 9 of this SRS "
+     "records all ten limitations.",
+     "Deck slide 1; \u00a79"),
+    ("2", "Feed subsystem requirements",
+     "FEED-01 to FEED-14 on one slide, two columns. Expand the five that carry "
+     "design weight: FEED-03 normalisation, FEED-04 dedup with provenance, "
+     "FEED-07 allowlist precedence, FEED-09 STIX/TAXII, FEED-10 last-good "
+     "snapshot on failure. Say that no feed licence is cleared yet (L3) and no "
+     "TAXII endpoint is confirmed (L4).",
+     "\u00a74.1; \u00a79 / L3, L4"),
+    ("3", "Dashboard requirements",
+     "DASH-01 to DASH-12 on one slide, two columns, anchored on DASH-04 "
+     "source-IP attribution because that is point 10 of the project brief. "
+     "Note DASH-10: hostile domains render as inert text, never as links. The "
+     "query-log column contract with Saksham is still unsigned (L5).",
+     "\u00a74.2; \u00a77; \u00a79 / L5"),
+    ("4", "Non-functional requirements",
+     "The four measurable targets NFR-01 to NFR-04 as headline cards, then the "
+     "six binding constraints NFR-05 to NFR-10. Say the word \"target\" out "
+     "loud for all four: none has been measured (L2). NFR-01 is our \u22641 ms "
+     "slice of the project-level <100 ms budget, and its feasibility rests on "
+     "the reversed-domain index, not on optimism.",
+     "\u00a75; \u00a79 / L2"),
+    ("5", "Conceptual design \u2014 architecture and data model",
+     "Context diagram and ER diagram side by side. Five components, three "
+     "owners, interfaces IF-1 to IF-6; IF-1 is in-process, so a lookup costs no "
+     "network hop. Then the three design decisions: reversed domain storage "
+     "turns a suffix match into an indexed prefix scan, dedup keeps one "
+     "indicator row with one provenance row per source, and expiry deactivates "
+     "rather than deletes so an old block stays explainable. State the "
+     "query-log retention figure as a chosen assumption (L8).",
+     "Appendix A, Figures A-1 and A-2; \u00a73.2; \u00a79 / L8"),
+    ("6", "Conceptual design \u2014 dashboard wireframes",
+     "All six screens W-01 to W-06 in one grid with the requirement each "
+     "satisfies. Walk W-01 overview, W-02 query log, W-03 source-IP detail. "
+     "Every number on every screen is illustrative fixture data (L9) and every "
+     "domain uses a reserved TLD so nothing real is implicated.",
+     "Appendix A, Figures A-3 to A-8; \u00a74.2; \u00a79 / L9"),
+    ("7", "Progress of Paper I",
+     "Ten papers, all published after 2021, in four themes: DGA detection, DNS "
+     "tunnelling, encrypted DNS, and STIX/TAXII. Then the research gap the "
+     "paper argues \u2014 feeds and models are almost always evaluated "
+     "separately, and no paper in the set evaluates one resolver running both "
+     "in a single decision path that records which layer decided. Close with an "
+     "honest done / in-progress / not-started split. All ten are arXiv "
+     "preprints and their metrics have not been re-validated (L10).",
+     "Appendix D; \u00a79 / L10"),
+    ("8", "Thank you and asks of the guide",
+     "Close with three specific asks: sign this SRS so v1.0 becomes the "
+     "baseline, approve one threat-intelligence source under FEED-13 so "
+     "ingestion can legally begin, and confirm the actual Presentation-II slot "
+     "with the coordinator because the scheduled window has passed (L7).",
+     "Deck slide 8; Appendix C; \u00a79 / L7"),
 ]
 
 
@@ -924,14 +926,14 @@ def build_blocks():
        "The official Presentation-II content is \"SRS, Conceptual Design, "
        "Progress of Paper-I\" (academic schedule row 5). The deck has been built "
        "from this document and is at docs/presentations/"
-       "DNS_Filtering_Presentation_II.pptx — 18 slides, speaker notes on every "
+       "DNS_Filtering_Presentation_II.pptx — 8 slides, speaker notes on every "
        "slide, in the same template as the approved synopsis deck. The table "
        "below is the slide-by-slide mapping back to the sections of this SRS, so "
        "that the two cannot drift apart."))
     a(("p",
        "Note limitation L7: the scheduled window has passed, so the actual slot "
-       "must be confirmed with the project coordinator, and slide 3 says so "
-       "plainly rather than implying the milestone was met on time."))
+       "must be confirmed with the project coordinator. The deck does not print "
+       "this on a slide; it is spoken from the slide-8 notes and recorded here and in \u00a79."))
     a(("table", {
         "cols": ["Slide", "Content", "What to say", "Source"],
         "widths": [1.6, 4.4, 10.4, 7.6],

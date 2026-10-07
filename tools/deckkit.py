@@ -378,6 +378,13 @@ def lint(prs, tolerance_in=0.02):
                         f"slide {i}: '{name}' overflows bottom edge to "
                         f"{y + h:.2f}in (slide {sh_in:.2f}in)")
 
+            # content must not run under the footer band (top of band = SH-0.34)
+            band = sh_in - 0.34
+            if not is_oval and y < band - 0.01 and y + h > band + 0.01:
+                errors.append(
+                    f"slide {i}: '{name}' runs under the footer band — "
+                    f"bottom {y + h:.3f}in vs band top {band:.2f}in")
+
             # estimated text overflow
             if shp.has_text_frame and shp.text_frame.text.strip():
                 total = 0.0

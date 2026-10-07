@@ -81,7 +81,7 @@ def main(src):
 
     sheet = os.path.join(outdir, base + "_contact_sheet.png")
     contact_sheet(paths, sheet,
-                  "DNS Filtering Service — Presentation II  ·  18 slides")
+                  f"DNS Filtering Service — Presentation II  ·  {len(paths)} slides")
 
     print(f"  {len(paths)} slide PNGs      -> {os.path.relpath(outdir)}")
     print(f"  multi-page PDF      -> {os.path.relpath(pdf)}")
