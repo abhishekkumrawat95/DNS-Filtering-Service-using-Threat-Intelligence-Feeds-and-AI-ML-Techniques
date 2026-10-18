@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1200" viewBox="0 0 1520 1200">
+<rect x="0.0" y="0.0" width="1520.0" height="1200.0" fill="#FAFBFC"/>
+<text x="40.0" y="44.0" font-family="Helvetica" font-size="18" fill="#1E2A3A" font-weight="bold">Resolver Component Model</text>
+<text x="40.0" y="66.0" font-family="Helvetica" font-size="10.5" fill="#5A6472">DNS Filtering Service  ·  DNSF-3 / PLAN-W09-S  ·  v1.0 (draft for guide review)</text>
+<rect x="40.0" y="90.0" width="1180.0" height="870.0" fill="#3D7BEA" rx="10" fill-opacity="0.05"/>
+<rect x="40.0" y="90.0" width="1180.0" height="870.0" fill="none" stroke="#3D7BEA" stroke-width="1.6" rx="10"/>
+<text x="56.0" y="114.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold">DNS Filtering Resolver — internal components</text>
+<rect x="1102.0" y="100.0" width="75.1" height="15.0" fill="#3D7BEA" rx="7.5"/>
+<text x="1139.6" y="111.0" font-family="Helvetica" font-size="8" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Saksham Pathak</text>
+<text x="60.0" y="130.0" font-family="Helvetica" font-size="9" fill="#8A94A2" font-weight="bold">INGRESS</text>
+<rect x="60.0" y="142.0" width="250.0" height="80.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="60.0" y="142.0" width="4.0" height="80.0" fill="#3D7BEA" rx="2"/>
+<text x="74.0" y="161.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">UDP / TCP listener</text>
+<text x="74.0" y="178.0" font-family="Helvetica" font-size="9" fill="#5A6472">RFC 1035 wire format</text>
+<text x="74.0" y="191.5" font-family="Helvetica" font-size="9" fill="#5A6472">TCP fallback on truncation</text>
+<rect x="60.0" y="232.0" width="250.0" height="80.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="60.0" y="232.0" width="4.0" height="80.0" fill="#3D7BEA" rx="2"/>
+<text x="74.0" y="251.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">DoH listener</text>
+<text x="74.0" y="268.0" font-family="Helvetica" font-size="9" fill="#5A6472">RFC 8484 — application/dns-message</text>
+<text x="74.0" y="281.5" font-family="Helvetica" font-size="9" fill="#5A6472">HTTP/2, GET + POST</text>
+<rect x="60.0" y="322.0" width="250.0" height="80.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="60.0" y="322.0" width="4.0" height="80.0" fill="#3D7BEA" rx="2"/>
+<text x="74.0" y="341.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">DTLS listener</text>
+<text x="74.0" y="358.0" font-family="Helvetica" font-size="9" fill="#5A6472">RFC 8094 — DNS over DTLS</text>
+<text x="74.0" y="371.5" font-family="Helvetica" font-size="9" fill="#5A6472">optional mutual TLS</text>
+<rect x="60.0" y="412.0" width="250.0" height="80.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="60.0" y="412.0" width="4.0" height="80.0" fill="#3D7BEA" rx="2"/>
+<text x="74.0" y="431.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Passive readers</text>
+<text x="74.0" y="448.0" font-family="Helvetica" font-size="9" fill="#5A6472">PCAP (scapy / dpkt)</text>
+<text x="74.0" y="461.5" font-family="Helvetica" font-size="9" fill="#5A6472">Zeek TSV</text>
+<rect x="380.0" y="135.0" width="310.0" height="95.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="380.0" y="135.0" width="4.0" height="95.0" fill="#3D7BEA" rx="2"/>
+<text x="394.0" y="154.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Protocol normaliser</text>
+<text x="394.0" y="171.0" font-family="Helvetica" font-size="9" fill="#5A6472">wire → internal query object</text>
+<text x="394.0" y="184.5" font-family="Helvetica" font-size="9" fill="#5A6472">EDNS(0) · 0x20 case randomisation (RFC 8482)</text>
+<text x="394.0" y="198.0" font-family="Helvetica" font-size="9" fill="#5A6472">QNAME minimisation on egress (RFC 9156)</text>
+<rect x="380.0" y="270.0" width="310.0" height="105.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="380.0" y="270.0" width="4.0" height="105.0" fill="#3D7BEA" rx="2"/>
+<text x="394.0" y="289.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">1  Cache</text>
+<text x="394.0" y="306.0" font-family="Helvetica" font-size="9" fill="#5A6472">positive + negative TTL</text>
+<text x="394.0" y="319.5" font-family="Helvetica" font-size="9" fill="#5A6472">LRU eviction, bounded entries</text>
+<text x="394.0" y="333.0" font-family="Helvetica" font-size="9" fill="#5A6472">policy invalidation</text>
+<rect x="380.0" y="415.0" width="310.0" height="105.0" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.6" rx="8"/>
+<rect x="380.0" y="415.0" width="4.0" height="105.0" fill="#0FA3A3" rx="2"/>
+<text x="394.0" y="434.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">2  Allowlist + feed</text>
+<text x="394.0" y="451.0" font-family="Helvetica" font-size="9" fill="#5A6472">IF-1  lookup(domain)</text>
+<text x="394.0" y="464.5" font-family="Helvetica" font-size="9" fill="#5A6472">allowlist precedence</text>
+<text x="394.0" y="478.0" font-family="Helvetica" font-size="9" fill="#5A6472">in-process, no network I/O</text>
+<rect x="380.0" y="560.0" width="310.0" height="105.0" fill="#FFFFFF" stroke="#7A5AF0" stroke-width="1.6" rx="8"/>
+<rect x="380.0" y="560.0" width="4.0" height="105.0" fill="#7A5AF0" rx="2"/>
+<text x="394.0" y="579.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">3  Detectors</text>
+<text x="394.0" y="596.0" font-family="Helvetica" font-size="9" fill="#5A6472">IF-7  predict(domain, window)</text>
+<text x="394.0" y="609.5" font-family="Helvetica" font-size="9" fill="#5A6472">DGA + tunnelling</text>
+<text x="394.0" y="623.0" font-family="Helvetica" font-size="9" fill="#5A6472">bounded inference timeout</text>
+<rect x="380.0" y="705.0" width="310.0" height="105.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="380.0" y="705.0" width="4.0" height="105.0" fill="#3D7BEA" rx="2"/>
+<text x="394.0" y="724.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">4  Forward</text>
+<text x="394.0" y="741.0" font-family="Helvetica" font-size="9" fill="#5A6472">upstream pool + health</text>
+<text x="394.0" y="754.5" font-family="Helvetica" font-size="9" fill="#5A6472">DoT / DoH preferred</text>
+<text x="394.0" y="768.0" font-family="Helvetica" font-size="9" fill="#5A6472">store answer + TTL → stage 1</text>
+<line x1="535.0" y1="230.0" x2="535.0" y2="270.0" stroke="#5A6472" stroke-width="1.7"/>
+<line x1="535.0" y1="270.0" x2="530.9" y2="264.3" stroke="#5A6472" stroke-width="1.7"/>
+<line x1="535.0" y1="270.0" x2="539.1" y2="264.3" stroke="#5A6472" stroke-width="1.7"/>
+<rect x="740.0" y="420.0" width="440.0" height="115.0" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.6" rx="8"/>
+<rect x="740.0" y="420.0" width="4.0" height="115.0" fill="#0FA3A3" rx="2"/>
+<text x="754.0" y="439.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Threat-intelligence subsystem</text>
+<text x="754.0" y="456.0" font-family="Helvetica" font-size="9" fill="#5A6472">IF-1  lookup(domain) → action, reason_code, indicator_id,</text>
+<text x="754.0" y="469.5" font-family="Helvetica" font-size="9" fill="#5A6472">        source, confidence, matched_pattern</text>
+<text x="754.0" y="483.0" font-family="Helvetica" font-size="9" fill="#5A6472">owner: Gayatri Patil</text>
+<rect x="740.0" y="560.0" width="440.0" height="115.0" fill="#FFFFFF" stroke="#7A5AF0" stroke-width="1.6" rx="8"/>
+<rect x="740.0" y="560.0" width="4.0" height="115.0" fill="#7A5AF0" rx="2"/>
+<text x="754.0" y="579.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Detection models</text>
+<text x="754.0" y="596.0" font-family="Helvetica" font-size="9" fill="#5A6472">IF-7  predict(domain, window) → label, score,</text>
+<text x="754.0" y="609.5" font-family="Helvetica" font-size="9" fill="#5A6472">        model_name, model_version</text>
+<text x="754.0" y="623.0" font-family="Helvetica" font-size="9" fill="#5A6472">owner: Abhishek Kumrawat</text>
+<rect x="740.0" y="700.0" width="440.0" height="115.0" fill="#FFFFFF" stroke="#8A94A2" stroke-width="1.6" rx="8" stroke-dasharray="5 4"/>
+<rect x="740.0" y="700.0" width="4.0" height="115.0" fill="#8A94A2" rx="2"/>
+<text x="754.0" y="719.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Upstream resolver</text>
+<text x="754.0" y="736.0" font-family="Helvetica" font-size="9" fill="#5A6472">authoritative + recursive</text>
+<text x="754.0" y="749.5" font-family="Helvetica" font-size="9" fill="#5A6472">DoT / DoH / UDP, 0x20, QNAME-min</text>
+<line x1="690.0" y1="477.0" x2="740.0" y2="477.0" stroke="#5A6472" stroke-width="1.7"/>
+<line x1="740.0" y1="477.0" x2="734.3" y2="481.1" stroke="#5A6472" stroke-width="1.7"/>
+<line x1="740.0" y1="477.0" x2="734.3" y2="472.9" stroke="#5A6472" stroke-width="1.7"/>
+<text x="715.0" y="470.0" font-family="Helvetica" font-size="8.5" fill="#3D7BEA" font-weight="bold" text-anchor="middle">IF-1</text>
+<line x1="690.0" y1="617.0" x2="740.0" y2="617.0" stroke="#5A6472" stroke-width="1.7"/>
+<line x1="740.0" y1="617.0" x2="734.3" y2="621.1" stroke="#5A6472" stroke-width="1.7"/>
+<line x1="740.0" y1="617.0" x2="734.3" y2="612.9" stroke="#5A6472" stroke-width="1.7"/>
+<text x="715.0" y="610.0" font-family="Helvetica" font-size="8.5" fill="#3D7BEA" font-weight="bold" text-anchor="middle">IF-7</text>
+<line x1="690.0" y1="757.0" x2="740.0" y2="757.0" stroke="#5A6472" stroke-width="1.7"/>
+<line x1="740.0" y1="757.0" x2="734.3" y2="761.1" stroke="#5A6472" stroke-width="1.7"/>
+<line x1="740.0" y1="757.0" x2="734.3" y2="752.9" stroke="#5A6472" stroke-width="1.7"/>
+<text x="715.0" y="750.0" font-family="Helvetica" font-size="8.5" fill="#3D7BEA" font-weight="bold" text-anchor="middle">IF-4</text>
+<rect x="740.0" y="135.0" width="440.0" height="95.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="740.0" y="135.0" width="4.0" height="95.0" fill="#3D7BEA" rx="2"/>
+<text x="754.0" y="154.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Metrics + health</text>
+<text x="754.0" y="171.0" font-family="Helvetica" font-size="9" fill="#5A6472">counters, latency histogram, cache occupancy</text>
+<text x="754.0" y="184.5" font-family="Helvetica" font-size="9" fill="#5A6472">for the monitoring surface</text>
+<rect x="740.0" y="250.0" width="440.0" height="95.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="740.0" y="250.0" width="4.0" height="95.0" fill="#3D7BEA" rx="2"/>
+<text x="754.0" y="269.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Policy + config</text>
+<text x="754.0" y="286.0" font-family="Helvetica" font-size="9" fill="#5A6472">thresholds, block RCODE + EDE, allowlist admin writes</text>
+<text x="754.0" y="299.5" font-family="Helvetica" font-size="9" fill="#5A6472">versioned, hot-reloadable</text>
+<line x1="740.0" y1="290.0" x2="690.0" y2="290.0" stroke="#8A94A2" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="690.0" y1="290.0" x2="694.9" y2="286.5" stroke="#8A94A2" stroke-width="1.3"/>
+<line x1="690.0" y1="290.0" x2="694.9" y2="293.5" stroke="#8A94A2" stroke-width="1.3"/>
+<text x="715.0" y="283.0" font-family="Helvetica" font-size="8" fill="#8A94A2" text-anchor="middle">governs</text>
+<rect x="60.0" y="520.0" width="250.0" height="72.0" fill="#FFFFFF" stroke="#7A5AF0" stroke-width="1.6" rx="8"/>
+<rect x="60.0" y="520.0" width="4.0" height="72.0" fill="#7A5AF0" rx="2"/>
+<text x="74.0" y="539.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Per-client query window</text>
+<text x="74.0" y="556.0" font-family="Helvetica" font-size="9" fill="#5A6472">flow state, not per-domain state</text>
+<text x="74.0" y="569.5" font-family="Helvetica" font-size="9" fill="#5A6472">consumed by the tunnelling detector</text>
+<line x1="310.0" y1="556.0" x2="345.0" y2="556.0" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="345.0" y1="556.0" x2="339.3" y2="560.1" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="345.0" y1="556.0" x2="339.3" y2="551.9" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="345.0" y1="556.0" x2="345.0" y2="612.0" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="345.0" y1="612.0" x2="340.9" y2="606.3" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="345.0" y1="612.0" x2="349.1" y2="606.3" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="345.0" y1="612.0" x2="380.0" y2="612.0" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="612.0" x2="374.3" y2="616.1" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="612.0" x2="374.3" y2="607.9" stroke="#5A6472" stroke-width="1.5"/>
+<rect x="60.0" y="630.0" width="250.0" height="92.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="60.0" y="630.0" width="4.0" height="92.0" fill="#3D7BEA" rx="2"/>
+<text x="74.0" y="649.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Log writer</text>
+<text x="74.0" y="666.0" font-family="Helvetica" font-size="9" fill="#5A6472">IF-2 / IF-3 — one row per decision</text>
+<text x="74.0" y="679.5" font-family="Helvetica" font-size="9" fill="#5A6472">append-only, bounded queue</text>
+<text x="74.0" y="693.0" font-family="Helvetica" font-size="9" fill="#5A6472">never fails a query</text>
+<line x1="310.0" y1="175.0" x2="380.0" y2="160.0" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="160.0" x2="375.3" y2="165.2" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="160.0" x2="373.6" y2="157.2" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="310.0" y1="265.0" x2="380.0" y2="178.0" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="178.0" x2="379.6" y2="185.0" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="178.0" x2="373.3" y2="179.9" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="310.0" y1="355.0" x2="380.0" y2="196.0" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="196.0" x2="381.5" y2="202.8" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="196.0" x2="374.0" y2="199.5" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="310.0" y1="445.0" x2="380.0" y2="214.0" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="214.0" x2="382.3" y2="220.6" stroke="#5A6472" stroke-width="1.5"/>
+<line x1="380.0" y1="214.0" x2="374.4" y2="218.2" stroke="#5A6472" stroke-width="1.5"/>
+<text x="318.0" y="300.0" font-family="Helvetica" font-size="8" fill="#8A94A2">any transport</text>
+<text x="40.0" y="992.0" font-family="Helvetica" font-size="9" fill="#8A94A2" font-weight="bold">STORES</text>
+<rect x="40.0" y="1004.0" width="260.0" height="100.0" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.6" rx="8"/>
+<rect x="40.0" y="1004.0" width="4.0" height="100.0" fill="#0FA3A3" rx="2"/>
+<text x="54.0" y="1023.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">query_log</text>
+<text x="54.0" y="1040.0" font-family="Helvetica" font-size="9" fill="#5A6472">one row per decision, append-only</text>
+<text x="54.0" y="1053.5" font-family="Helvetica" font-size="9" fill="#5A6472">owner: Gayatri Patil (schema) + resolver (writer)</text>
+<rect x="330.0" y="1004.0" width="260.0" height="100.0" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.6" rx="8"/>
+<rect x="330.0" y="1004.0" width="4.0" height="100.0" fill="#0FA3A3" rx="2"/>
+<text x="344.0" y="1023.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">indicator store</text>
+<text x="344.0" y="1040.0" font-family="Helvetica" font-size="9" fill="#5A6472">indicator, indicator_source, allowlist_entry</text>
+<text x="344.0" y="1053.5" font-family="Helvetica" font-size="9" fill="#5A6472">owner: Gayatri Patil</text>
+<rect x="620.0" y="1004.0" width="260.0" height="100.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="620.0" y="1004.0" width="4.0" height="100.0" fill="#3D7BEA" rx="2"/>
+<text x="634.0" y="1023.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">passive_run / passive_finding</text>
+<text x="634.0" y="1040.0" font-family="Helvetica" font-size="9" fill="#5A6472">IF-6 — same reason-code vocabulary as the live path</text>
+<rect x="910.0" y="1004.0" width="270.0" height="100.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.6" rx="8"/>
+<rect x="910.0" y="1004.0" width="4.0" height="100.0" fill="#3D7BEA" rx="2"/>
+<text x="924.0" y="1023.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" font-weight="bold">Configuration store</text>
+<text x="924.0" y="1040.0" font-family="Helvetica" font-size="9" fill="#5A6472">thresholds, allowlist, upstream list — versioned</text>
+<line x1="175.0" y1="722.0" x2="175.0" y2="1004.0" stroke="#5A6472" stroke-width="1.6"/>
+<line x1="175.0" y1="1004.0" x2="170.9" y2="998.3" stroke="#5A6472" stroke-width="1.6"/>
+<line x1="175.0" y1="1004.0" x2="179.1" y2="998.3" stroke="#5A6472" stroke-width="1.6"/>
+<text x="186.0" y="870.0" font-family="Helvetica" font-size="8.5" fill="#3D7BEA" font-weight="bold">IF-2 / IF-3</text>
+<text x="1240.0" y="120.0" font-family="Helvetica" font-size="9" fill="#5A6472" font-weight="bold">LEGEND</text>
+<rect x="1240.0" y="133.0" width="16.0" height="10.0" fill="#FFFFFF" stroke="#3D7BEA" stroke-width="1.5" rx="5"/>
+<text x="1264.0" y="142.0" font-family="Helvetica" font-size="9" fill="#1E2A3A">Saksham Pathak — resolver workstream</text>
+<rect x="1240.0" y="154.0" width="16.0" height="10.0" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.5" rx="5"/>
+<text x="1264.0" y="163.0" font-family="Helvetica" font-size="9" fill="#1E2A3A">Gayatri Patil — feed / store workstream</text>
+<rect x="1240.0" y="175.0" width="16.0" height="10.0" fill="#FFFFFF" stroke="#7A5AF0" stroke-width="1.5" rx="5"/>
+<text x="1264.0" y="184.0" font-family="Helvetica" font-size="9" fill="#1E2A3A">Abhishek Kumrawat — detection workstream</text>
+<rect x="1240.0" y="196.0" width="16.0" height="10.0" fill="#FFFFFF" stroke="#8A94A2" stroke-width="1.5" rx="5"/>
+<text x="1264.0" y="205.0" font-family="Helvetica" font-size="9" fill="#1E2A3A">external system</text>
+<text x="1240.0" y="240.0" font-family="Helvetica" font-size="9" fill="#5A6472">IF-1, IF-2, IF-3, IF-4 and IF-6 are defined</text>
+<text x="1240.0" y="254.0" font-family="Helvetica" font-size="9" fill="#5A6472">in the feed / dashboard SRS.</text>
+<text x="1240.0" y="276.0" font-family="Helvetica" font-size="9" fill="#5A6472">IF-7 is defined in this SRS (Appendix B)</text>
+<text x="1240.0" y="290.0" font-family="Helvetica" font-size="9" fill="#5A6472">and needs the detection owner's sign-off (L6).</text>
+<line x1="40.0" y1="1154.0" x2="1480.0" y2="1154.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="40.0" y="1172.0" font-family="Helvetica" font-size="8.5" fill="#8A94A2">Figure R-2 · Resolver component model · PLAN-W09-S · stage order 1→4 is normative and matches the system context diagram</text>
+</svg>
