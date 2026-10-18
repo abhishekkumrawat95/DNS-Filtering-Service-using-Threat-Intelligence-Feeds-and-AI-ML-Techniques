@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect x="0.0" y="0.0" width="1400.0" height="900.0" fill="#F1F4F7"/>
+<rect x="0.0" y="0.0" width="1400.0" height="54.0" fill="#FFFFFF"/>
+<line x1="0.0" y1="54.0" x2="1400.0" y2="54.0" stroke="#D8DEE6" stroke-width="1.0"/>
+<rect x="24.0" y="17.0" width="20.0" height="20.0" fill="#0FA3A3" rx="5"/>
+<text x="30.0" y="32.0" font-family="Helvetica" font-size="12" fill="#FFFFFF" font-weight="bold">D</text>
+<text x="54.0" y="32.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">DNS Filtering Service</text>
+<text x="300.0" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Overview</text>
+<text x="379.6" y="32.0" font-family="Helvetica" font-size="11.5" fill="#0FA3A3" font-weight="bold">Query Log</text>
+<rect x="379.6" y="42.0" width="53.7" height="2.5" fill="#0FA3A3"/>
+<text x="463.3" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Indicators</text>
+<text x="545.0" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Feeds</text>
+<text x="607.2" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Passive Analysis</text>
+<text x="1376.0" y="32.0" font-family="Helvetica" font-size="11" fill="#5A6472" text-anchor="end">analyst@sviit</text>
+<circle cx="1284.0" cy="27.0" r="10.0" fill="#E8ECF1" stroke="#D8DEE6" stroke-width="1.0"/>
+<text x="24.0" y="88.0" font-family="Helvetica" font-size="20" fill="#1E2A3A" font-weight="bold">Query Log</text>
+<text x="24.0" y="108.0" font-family="Helvetica" font-size="11" fill="#5A6472">Every resolver decision, with the source IP that asked and the reason it was blocked.</text>
+<rect x="24.0" y="134.0" width="1352.0" height="94.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="40.0" y="156.0" font-family="Helvetica" font-size="9" fill="#5A6472" font-weight="bold">FILTERS</text>
+<text x="40.0" y="168.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-weight="bold"></text>
+<rect x="40.0" y="174.0" width="150.0" height="32.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="50.0" y="194.0" font-family="Helvetica" font-size="11" fill="#1E2A3A">Last 24 hours</text>
+<polyline points="172.0,187.0 176.0,192.0 180.0,187.0" fill="none" stroke="#5A6472" stroke-width="1.3"/>
+<text x="202.0" y="168.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-weight="bold"></text>
+<rect x="202.0" y="174.0" width="120.0" height="32.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="212.0" y="194.0" font-family="Helvetica" font-size="11" fill="#1E2A3A">Action: All</text>
+<polyline points="304.0,187.0 308.0,192.0 312.0,187.0" fill="none" stroke="#5A6472" stroke-width="1.3"/>
+<text x="334.0" y="168.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-weight="bold"></text>
+<rect x="334.0" y="174.0" width="180.0" height="32.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="344.0" y="194.0" font-family="Helvetica" font-size="11" fill="#1E2A3A">Reason: All</text>
+<polyline points="496.0,187.0 500.0,192.0 504.0,187.0" fill="none" stroke="#5A6472" stroke-width="1.3"/>
+<text x="526.0" y="168.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-weight="bold"></text>
+<rect x="526.0" y="174.0" width="150.0" height="32.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="536.0" y="194.0" font-family="Helvetica" font-size="11" fill="#8A94A2">Source IP</text>
+<text x="688.0" y="168.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-weight="bold"></text>
+<rect x="688.0" y="174.0" width="240.0" height="32.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="698.0" y="194.0" font-family="Helvetica" font-size="11" fill="#8A94A2">Domain contains…</text>
+<rect x="940.0" y="174.0" width="78.0" height="32.0" fill="#0FA3A3" rx="5"/>
+<text x="979.0" y="194.0" font-family="Helvetica" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Apply</text>
+<rect x="1026.0" y="174.0" width="78.0" height="32.0" fill="#FFFFFF" stroke="#5A6472" stroke-width="1.0" rx="5"/>
+<text x="1065.0" y="194.0" font-family="Helvetica" font-size="11" fill="#5A6472" font-weight="bold" text-anchor="middle">Reset</text>
+<rect x="1258.0" y="174.0" width="102.0" height="32.0" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.0" rx="5"/>
+<text x="1309.0" y="194.0" font-family="Helvetica" font-size="11" fill="#0FA3A3" font-weight="bold" text-anchor="middle">Export CSV</text>
+<rect x="24.0" y="244.0" width="1352.0" height="582.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="40.0" y="270.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">3,412 blocked of 128,430 queries</text>
+<text x="40.0" y="287.0" font-family="Helvetica" font-size="10" fill="#5A6472">Matching the current filter · newest first · auto-refresh every 10 s</text>
+<rect x="25.0" y="300.0" width="1350.0" height="30.0" fill="#F5F7FA" rx="0"/>
+<line x1="25.0" y1="330.0" x2="1375.0" y2="330.0" stroke="#D8DEE6" stroke-width="1.0"/>
+<text x="37.0" y="320.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">TIMESTAMP</text>
+<text x="192.0" y="320.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">SOURCE IP</text>
+<text x="312.0" y="320.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">DOMAIN</text>
+<text x="652.0" y="320.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">QTYPE</text>
+<text x="712.0" y="320.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">TRANSPORT</text>
+<text x="807.0" y="320.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">ACTION</text>
+<text x="899.0" y="320.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">REASON</text>
+<text x="1175.0" y="320.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold" text-anchor="end">SCORE</text>
+<text x="1235.0" y="320.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold" text-anchor="end">MS</text>
+<text x="37.0" y="350.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:41.117</text>
+<text x="192.0" y="350.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.4.37</text>
+<text x="312.0" y="350.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">7f3kqmzx1p.example</text>
+<text x="652.0" y="350.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="350.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="350.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<text x="899.0" y="350.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">DGA classifier</text>
+<text x="1175.0" y="350.0" font-family="Helvetica" font-size="10.5" fill="#3D7BEA" font-weight="bold" text-anchor="end">0.98</text>
+<text x="1235.0" y="350.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">4</text>
+<line x1="25.0" y1="363.0" x2="1375.0" y2="363.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="363.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="383.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:40.902</text>
+<text x="192.0" y="383.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.4.112</text>
+<text x="312.0" y="383.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">login-secure-update.example</text>
+<text x="652.0" y="383.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="383.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">DoH</text>
+<text x="807.0" y="383.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<text x="899.0" y="383.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Feed · phishing-feed</text>
+<text x="1175.0" y="383.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="383.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">2</text>
+<line x1="25.0" y1="396.0" x2="1375.0" y2="396.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="416.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:40.771</text>
+<text x="192.0" y="416.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">192.168.30.8</text>
+<text x="312.0" y="416.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">api.vendor-telemetry.example</text>
+<text x="652.0" y="416.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="416.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="416.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">ALLOWED</text>
+<text x="899.0" y="416.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Cache hit</text>
+<text x="1175.0" y="416.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="416.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0</text>
+<line x1="25.0" y1="429.0" x2="1375.0" y2="429.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="429.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="449.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:39.640</text>
+<text x="192.0" y="449.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.4.37</text>
+<text x="312.0" y="449.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">cdn-node-47.test</text>
+<text x="652.0" y="449.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">TXT</text>
+<text x="712.0" y="449.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="449.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<text x="899.0" y="449.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Tunnelling detector</text>
+<text x="1175.0" y="449.0" font-family="Helvetica" font-size="10.5" fill="#7A5AF0" font-weight="bold" text-anchor="end">0.91</text>
+<text x="1235.0" y="449.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">6</text>
+<line x1="25.0" y1="462.0" x2="1375.0" y2="462.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="482.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:39.511</text>
+<text x="192.0" y="482.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.5.61</text>
+<text x="312.0" y="482.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">docs.internal-wiki.example</text>
+<text x="652.0" y="482.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="482.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">DoT</text>
+<text x="807.0" y="482.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">ALLOWED</text>
+<text x="899.0" y="482.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Allowlist</text>
+<text x="1175.0" y="482.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="482.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">1</text>
+<line x1="25.0" y1="495.0" x2="1375.0" y2="495.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="495.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="515.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:38.388</text>
+<text x="192.0" y="515.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">192.168.30.21</text>
+<text x="312.0" y="515.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">updates.printer-vendor.example</text>
+<text x="652.0" y="515.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="515.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="515.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">ALLOWED</text>
+<text x="899.0" y="515.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Upstream resolved</text>
+<text x="1175.0" y="515.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="515.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">27</text>
+<line x1="25.0" y1="528.0" x2="1375.0" y2="528.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="548.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:37.204</text>
+<text x="192.0" y="548.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.4.112</text>
+<text x="312.0" y="548.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">a8d2f91c4b.test</text>
+<text x="652.0" y="548.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="548.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="548.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<text x="899.0" y="548.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">DGA classifier</text>
+<text x="1175.0" y="548.0" font-family="Helvetica" font-size="10.5" fill="#3D7BEA" font-weight="bold" text-anchor="end">0.95</text>
+<text x="1235.0" y="548.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">4</text>
+<line x1="25.0" y1="561.0" x2="1375.0" y2="561.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="561.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="581.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:36.980</text>
+<text x="192.0" y="581.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.6.44</text>
+<text x="312.0" y="581.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">ads-tracker-9.example</text>
+<text x="652.0" y="581.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="581.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="581.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<text x="899.0" y="581.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Local policy · advertising</text>
+<text x="1175.0" y="581.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="581.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">1</text>
+<line x1="25.0" y1="594.0" x2="1375.0" y2="594.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="614.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:36.115</text>
+<text x="192.0" y="614.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.4.9</text>
+<text x="312.0" y="614.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">mail.partner-domain.example</text>
+<text x="652.0" y="614.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">MX</text>
+<text x="712.0" y="614.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="614.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">ALLOWED</text>
+<text x="899.0" y="614.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Upstream resolved</text>
+<text x="1175.0" y="614.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="614.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">31</text>
+<line x1="25.0" y1="627.0" x2="1375.0" y2="627.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="627.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="647.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:35.702</text>
+<text x="192.0" y="647.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.4.37</text>
+<text x="312.0" y="647.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">mx-relay-backup.example</text>
+<text x="652.0" y="647.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="647.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="647.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<text x="899.0" y="647.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Feed · taxii-collection</text>
+<text x="1175.0" y="647.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="647.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">2</text>
+<line x1="25.0" y1="660.0" x2="1375.0" y2="660.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="680.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:34.559</text>
+<text x="192.0" y="680.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">192.168.30.8</text>
+<text x="312.0" y="680.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">ntp.pool-provider.example</text>
+<text x="652.0" y="680.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="680.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="680.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">ALLOWED</text>
+<text x="899.0" y="680.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Cache hit</text>
+<text x="1175.0" y="680.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="680.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0</text>
+<line x1="25.0" y1="693.0" x2="1375.0" y2="693.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="693.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="713.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:33.871</text>
+<text x="192.0" y="713.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.5.61</text>
+<text x="312.0" y="713.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">p0rtal-signin.invalid</text>
+<text x="652.0" y="713.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">A</text>
+<text x="712.0" y="713.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">DoH</text>
+<text x="807.0" y="713.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<text x="899.0" y="713.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Feed · phishing-feed</text>
+<text x="1175.0" y="713.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="713.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">3</text>
+<line x1="25.0" y1="726.0" x2="1375.0" y2="726.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="746.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:33.004</text>
+<text x="192.0" y="746.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.4.112</text>
+<text x="312.0" y="746.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">cdn-node-48.test</text>
+<text x="652.0" y="746.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">TXT</text>
+<text x="712.0" y="746.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="746.0" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<text x="899.0" y="746.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Tunnelling detector</text>
+<text x="1175.0" y="746.0" font-family="Helvetica" font-size="10.5" fill="#7A5AF0" font-weight="bold" text-anchor="end">0.88</text>
+<text x="1235.0" y="746.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">6</text>
+<line x1="25.0" y1="759.0" x2="1375.0" y2="759.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="759.0" width="1350.0" height="33.0" fill="#FAFBFC"/>
+<text x="37.0" y="779.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">14:22:32.330</text>
+<text x="192.0" y="779.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">10.20.4.9</text>
+<text x="312.0" y="779.0" font-family="Courier" font-size="10.5" fill="#1E2A3A">telemetry.os-vendor.example</text>
+<text x="652.0" y="779.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">AAAA</text>
+<text x="712.0" y="779.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">UDP</text>
+<text x="807.0" y="779.0" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">ALLOWED</text>
+<text x="899.0" y="779.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">Upstream resolved</text>
+<text x="1175.0" y="779.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">—</text>
+<text x="1235.0" y="779.0" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">22</text>
+<line x1="24.0" y1="790.0" x2="1376.0" y2="790.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="40.0" y="812.0" font-family="Helvetica" font-size="10.5" fill="#5A6472">Showing 1–14 of 3,412 blocked events</text>
+<rect x="1326.0" y="798.0" width="28.0" height="26.0" fill="none" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="1340.0" y="815.0" font-family="Helvetica" font-size="10.5" fill="#5A6472" text-anchor="middle">›</text>
+<rect x="1292.0" y="798.0" width="28.0" height="26.0" fill="none" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="1306.0" y="815.0" font-family="Helvetica" font-size="10.5" fill="#5A6472" text-anchor="middle">3</text>
+<rect x="1258.0" y="798.0" width="28.0" height="26.0" fill="none" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="1272.0" y="815.0" font-family="Helvetica" font-size="10.5" fill="#5A6472" text-anchor="middle">2</text>
+<rect x="1224.0" y="798.0" width="28.0" height="26.0" fill="#0FA3A3" rx="5"/>
+<text x="1238.0" y="815.0" font-family="Helvetica" font-size="10.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1</text>
+<rect x="1190.0" y="798.0" width="28.0" height="26.0" fill="none" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="1204.0" y="815.0" font-family="Helvetica" font-size="10.5" fill="#5A6472" text-anchor="middle">‹</text>
+<line x1="24.0" y1="848.0" x2="1376.0" y2="848.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="24.0" y="868.0" font-family="Helvetica" font-size="9.5" fill="#8A94A2" font-weight="bold">Wireframe W-02 — Query log with filters and export</text>
+<text x="1376.0" y="868.0" font-family="Helvetica" font-size="9.5" fill="#8A94A2" text-anchor="end">DNS Filtering Service · PLAN-W09-G (DNSF-2) · illustrative fixture data, not measured results</text>
+</svg>

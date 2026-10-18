@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect x="0.0" y="0.0" width="1400.0" height="900.0" fill="#F1F4F7"/>
+<rect x="0.0" y="0.0" width="1400.0" height="54.0" fill="#FFFFFF"/>
+<line x1="0.0" y1="54.0" x2="1400.0" y2="54.0" stroke="#D8DEE6" stroke-width="1.0"/>
+<rect x="24.0" y="17.0" width="20.0" height="20.0" fill="#0FA3A3" rx="5"/>
+<text x="30.0" y="32.0" font-family="Helvetica" font-size="12" fill="#FFFFFF" font-weight="bold">D</text>
+<text x="54.0" y="32.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">DNS Filtering Service</text>
+<text x="300.0" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Overview</text>
+<text x="379.6" y="32.0" font-family="Helvetica" font-size="11.5" fill="#0FA3A3" font-weight="bold">Query Log</text>
+<rect x="379.6" y="42.0" width="53.7" height="2.5" fill="#0FA3A3"/>
+<text x="463.3" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Indicators</text>
+<text x="545.0" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Feeds</text>
+<text x="607.2" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Passive Analysis</text>
+<text x="1376.0" y="32.0" font-family="Helvetica" font-size="11" fill="#5A6472" text-anchor="end">analyst@sviit</text>
+<circle cx="1284.0" cy="27.0" r="10.0" fill="#E8ECF1" stroke="#D8DEE6" stroke-width="1.0"/>
+<text x="24.0" y="88.0" font-family="Helvetica" font-size="20" fill="#1E2A3A" font-weight="bold">Source IP · 10.20.4.37</text>
+<text x="24.0" y="108.0" font-family="Helvetica" font-size="11" fill="#5A6472">Every malicious domain this host asked for — the attribution view an incident responder needs.</text>
+<text x="24.0" y="128.0" font-family="Helvetica" font-size="10" fill="#8A94A2">Query Log  ›  Source IP  ›  10.20.4.37</text>
+<rect x="24.0" y="140.0" width="1352.0" height="104.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="44.0" y="176.0" font-family="Courier" font-size="22" fill="#1E2A3A" font-weight="bold">10.20.4.37</text>
+<text x="44.0" y="198.0" font-family="Helvetica" font-size="10.5" fill="#5A6472">lab-win10-04  ·  first seen 2026-10-03 09:14  ·  last seen 2026-10-06 14:22</text>
+<rect x="44.0" y="210.0" width="64.2" height="18.0" fill="#F0523D" rx="9.0" fill-opacity="0.16"/>
+<rect x="44.0" y="210.0" width="64.2" height="18.0" fill="none" stroke="#F0523D" stroke-width="1.0" rx="9.0"/>
+<text x="76.1" y="222.5" font-family="Helvetica" font-size="9.5" fill="#F0523D" font-weight="bold" text-anchor="middle">HIGH RISK</text>
+<rect x="134.0" y="210.0" width="90.2" height="18.0" fill="#3D7BEA" rx="9.0" fill-opacity="0.16"/>
+<rect x="134.0" y="210.0" width="90.2" height="18.0" fill="none" stroke="#3D7BEA" stroke-width="1.0" rx="9.0"/>
+<text x="179.1" y="222.5" font-family="Helvetica" font-size="9.5" fill="#3D7BEA" font-weight="bold" text-anchor="middle">3 detection types</text>
+<rect x="1058.0" y="172.0" width="140.0" height="32.0" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.0" rx="5"/>
+<text x="1128.0" y="192.0" font-family="Helvetica" font-size="11" fill="#0FA3A3" font-weight="bold" text-anchor="middle">Add to watchlist</text>
+<rect x="1210.0" y="172.0" width="150.0" height="32.0" fill="#0FA3A3" rx="5"/>
+<text x="1285.0" y="192.0" font-family="Helvetica" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Export host report</text>
+<rect x="24.0" y="258.0" width="257.6" height="78.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="40.0" y="282.0" font-family="Helvetica" font-size="8.5" fill="#5A6472" font-weight="bold">QUERIES (24 H)</text>
+<text x="40.0" y="312.0" font-family="Helvetica" font-size="21" fill="#1E2A3A" font-weight="bold">8,942</text>
+<rect x="297.6" y="258.0" width="257.6" height="78.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="313.6" y="282.0" font-family="Helvetica" font-size="8.5" fill="#5A6472" font-weight="bold">BLOCKED</text>
+<text x="313.6" y="312.0" font-family="Helvetica" font-size="21" fill="#F0523D" font-weight="bold">412</text>
+<rect x="571.2" y="258.0" width="257.6" height="78.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="587.2" y="282.0" font-family="Helvetica" font-size="8.5" fill="#5A6472" font-weight="bold">DISTINCT MALICIOUS DOMAINS</text>
+<text x="587.2" y="312.0" font-family="Helvetica" font-size="21" fill="#F0523D" font-weight="bold">37</text>
+<rect x="844.8" y="258.0" width="257.6" height="78.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="860.8" y="282.0" font-family="Helvetica" font-size="8.5" fill="#5A6472" font-weight="bold">FIRST BLOCK</text>
+<text x="860.8" y="312.0" font-family="Helvetica" font-size="21" fill="#1E2A3A" font-weight="bold">09:41:06</text>
+<rect x="1118.4" y="258.0" width="257.6" height="78.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="1134.4" y="282.0" font-family="Helvetica" font-size="8.5" fill="#5A6472" font-weight="bold">BLOCK RATE</text>
+<text x="1134.4" y="312.0" font-family="Helvetica" font-size="21" fill="#F0523D" font-weight="bold">4.61%</text>
+<rect x="24.0" y="350.0" width="1352.0" height="112.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="40.0" y="376.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">Block activity — last 24 hours</text>
+<text x="40.0" y="393.0" font-family="Helvetica" font-size="10" fill="#5A6472">Each mark is a blocked query; clusters usually mean beaconing</text>
+<line x1="44.0" y1="418.0" x2="1356.0" y2="418.0" stroke="#E8ECF1" stroke-width="1.5"/>
+<line x1="70.2" y1="404.0" x2="70.2" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="109.6" y1="404.0" x2="109.6" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="122.7" y1="404.0" x2="122.7" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="280.2" y1="404.0" x2="280.2" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="293.3" y1="404.0" x2="293.3" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="306.4" y1="404.0" x2="306.4" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="313.0" y1="404.0" x2="313.0" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="319.5" y1="404.0" x2="319.5" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="477.0" y1="404.0" x2="477.0" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="581.9" y1="404.0" x2="581.9" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="595.0" y1="404.0" x2="595.0" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="608.2" y1="404.0" x2="608.2" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="765.6" y1="404.0" x2="765.6" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="778.7" y1="404.0" x2="778.7" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="857.4" y1="404.0" x2="857.4" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="962.4" y1="404.0" x2="962.4" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="969.0" y1="404.0" x2="969.0" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="975.5" y1="404.0" x2="975.5" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="982.1" y1="404.0" x2="982.1" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="988.6" y1="404.0" x2="988.6" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="1133.0" y1="404.0" x2="1133.0" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="1237.9" y1="404.0" x2="1237.9" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<line x1="1290.4" y1="404.0" x2="1290.4" y2="418.0" stroke="#F0523D" stroke-width="2.0"/>
+<text x="44.0" y="434.0" font-family="Helvetica" font-size="8.5" fill="#8A94A2" text-anchor="middle">00:00</text>
+<text x="372.0" y="434.0" font-family="Helvetica" font-size="8.5" fill="#8A94A2" text-anchor="middle">06:00</text>
+<text x="700.0" y="434.0" font-family="Helvetica" font-size="8.5" fill="#8A94A2" text-anchor="middle">12:00</text>
+<text x="1028.0" y="434.0" font-family="Helvetica" font-size="8.5" fill="#8A94A2" text-anchor="middle">18:00</text>
+<text x="1356.0" y="434.0" font-family="Helvetica" font-size="8.5" fill="#8A94A2" text-anchor="middle">24:00</text>
+<rect x="24.0" y="476.0" width="1352.0" height="350.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="40.0" y="502.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">Malicious domains queried by this host</text>
+<text x="40.0" y="519.0" font-family="Helvetica" font-size="10" fill="#5A6472">Shown as plain text — never hyperlinked, never resolved from the UI</text>
+<rect x="1282.3" y="490.0" width="77.7" height="24.0" fill="none" stroke="#0FA3A3" stroke-width="1.0" rx="5"/>
+<text x="1321.2" y="506.0" font-family="Helvetica" font-size="10.5" fill="#0FA3A3" font-weight="bold" text-anchor="middle">Export CSV</text>
+<rect x="25.0" y="532.0" width="1350.0" height="30.0" fill="#F5F7FA" rx="0"/>
+<line x1="25.0" y1="562.0" x2="1375.0" y2="562.0" stroke="#D8DEE6" stroke-width="1.0"/>
+<text x="37.0" y="552.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">DOMAIN</text>
+<text x="367.0" y="552.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">CATEGORY</text>
+<text x="497.0" y="552.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">DETECTED BY</text>
+<text x="687.0" y="552.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">INDICATOR SOURCE</text>
+<text x="887.0" y="552.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">FIRST SEEN</text>
+<text x="1022.0" y="552.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">LAST SEEN</text>
+<text x="1213.0" y="552.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold" text-anchor="end">COUNT</text>
+<text x="1237.0" y="552.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">ACTION</text>
+<text x="37.0" y="582.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">7f3kqmzx1p.example</text>
+<text x="367.0" y="582.5" font-family="Helvetica" font-size="10.5" fill="#3D7BEA" font-weight="bold">DGA</text>
+<text x="497.0" y="582.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">dga-classifier 0.98</text>
+<text x="687.0" y="582.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">model (no feed match)</text>
+<text x="887.0" y="582.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">09:41:06</text>
+<text x="1022.0" y="582.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">14:22:41</text>
+<text x="1213.0" y="582.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">214</text>
+<text x="1237.0" y="582.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<line x1="25.0" y1="596.0" x2="1375.0" y2="596.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="596.0" width="1350.0" height="34.0" fill="#FAFBFC"/>
+<text x="37.0" y="616.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">a8d2f91c4b.test</text>
+<text x="367.0" y="616.5" font-family="Helvetica" font-size="10.5" fill="#3D7BEA" font-weight="bold">DGA</text>
+<text x="497.0" y="616.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">dga-classifier 0.95</text>
+<text x="687.0" y="616.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">model (no feed match)</text>
+<text x="887.0" y="616.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">09:41:22</text>
+<text x="1022.0" y="616.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">14:19:03</text>
+<text x="1213.0" y="616.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">96</text>
+<text x="1237.0" y="616.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<line x1="25.0" y1="630.0" x2="1375.0" y2="630.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="650.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">cdn-node-47.test</text>
+<text x="367.0" y="650.5" font-family="Helvetica" font-size="10.5" fill="#7A5AF0" font-weight="bold">Tunnelling</text>
+<text x="497.0" y="650.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">tunnel-detector 0.91</text>
+<text x="687.0" y="650.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">model (no feed match)</text>
+<text x="887.0" y="650.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">10:02:55</text>
+<text x="1022.0" y="650.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">14:22:39</text>
+<text x="1213.0" y="650.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">63</text>
+<text x="1237.0" y="650.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<line x1="25.0" y1="664.0" x2="1375.0" y2="664.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="664.0" width="1350.0" height="34.0" fill="#FAFBFC"/>
+<text x="37.0" y="684.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">mx-relay-backup.example</text>
+<text x="367.0" y="684.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">C2</text>
+<text x="497.0" y="684.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">feed lookup</text>
+<text x="687.0" y="684.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">taxii-collection</text>
+<text x="887.0" y="684.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">11:17:40</text>
+<text x="1022.0" y="684.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">13:58:12</text>
+<text x="1213.0" y="684.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">24</text>
+<text x="1237.0" y="684.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<line x1="25.0" y1="698.0" x2="1375.0" y2="698.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="718.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">login-secure-update.example</text>
+<text x="367.0" y="718.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">Phishing</text>
+<text x="497.0" y="718.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">feed lookup</text>
+<text x="687.0" y="718.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">phishing-feed</text>
+<text x="887.0" y="718.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">12:03:19</text>
+<text x="1022.0" y="718.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">12:44:01</text>
+<text x="1213.0" y="718.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">9</text>
+<text x="1237.0" y="718.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<line x1="25.0" y1="732.0" x2="1375.0" y2="732.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="732.0" width="1350.0" height="34.0" fill="#FAFBFC"/>
+<text x="37.0" y="752.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">kq2m8vz0rt.example</text>
+<text x="367.0" y="752.5" font-family="Helvetica" font-size="10.5" fill="#3D7BEA" font-weight="bold">DGA</text>
+<text x="497.0" y="752.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">dga-classifier 0.93</text>
+<text x="687.0" y="752.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">model (no feed match)</text>
+<text x="887.0" y="752.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">13:28:44</text>
+<text x="1022.0" y="752.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">14:01:55</text>
+<text x="1213.0" y="752.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">6</text>
+<text x="1237.0" y="752.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">BLOCKED</text>
+<text x="40.0" y="800.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-style="italic">Note: 37 distinct domains matched; 6 shown. Repeated short-interval lookups of model-flagged domains are the classic C2 beaconing signature.</text>
+<line x1="24.0" y1="848.0" x2="1376.0" y2="848.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="24.0" y="868.0" font-family="Helvetica" font-size="9.5" fill="#8A94A2" font-weight="bold">Wireframe W-03 — Source-IP attribution / drill-down</text>
+<text x="1376.0" y="868.0" font-family="Helvetica" font-size="9.5" fill="#8A94A2" text-anchor="end">DNS Filtering Service · PLAN-W09-G (DNSF-2) · illustrative fixture data, not measured results</text>
+</svg>

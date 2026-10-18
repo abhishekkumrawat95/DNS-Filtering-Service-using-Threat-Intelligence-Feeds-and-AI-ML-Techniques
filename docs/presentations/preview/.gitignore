@@ -1,0 +1,3 @@
+# Per-slide intermediates, regenerate with:
+#   python3 tools/make_preview_pack.py docs/presentations/DNS_Filtering_Presentation_II.pptx
+slide_*.png

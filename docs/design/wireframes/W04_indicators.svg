@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect x="0.0" y="0.0" width="1400.0" height="900.0" fill="#F1F4F7"/>
+<rect x="0.0" y="0.0" width="1400.0" height="54.0" fill="#FFFFFF"/>
+<line x1="0.0" y1="54.0" x2="1400.0" y2="54.0" stroke="#D8DEE6" stroke-width="1.0"/>
+<rect x="24.0" y="17.0" width="20.0" height="20.0" fill="#0FA3A3" rx="5"/>
+<text x="30.0" y="32.0" font-family="Helvetica" font-size="12" fill="#FFFFFF" font-weight="bold">D</text>
+<text x="54.0" y="32.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">DNS Filtering Service</text>
+<text x="300.0" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Overview</text>
+<text x="379.6" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Query Log</text>
+<text x="463.3" y="32.0" font-family="Helvetica" font-size="11.5" fill="#0FA3A3" font-weight="bold">Indicators</text>
+<rect x="463.3" y="42.0" width="51.8" height="2.5" fill="#0FA3A3"/>
+<text x="545.0" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Feeds</text>
+<text x="607.2" y="32.0" font-family="Helvetica" font-size="11.5" fill="#5A6472">Passive Analysis</text>
+<text x="1376.0" y="32.0" font-family="Helvetica" font-size="11" fill="#5A6472" text-anchor="end">analyst@sviit</text>
+<circle cx="1284.0" cy="27.0" r="10.0" fill="#E8ECF1" stroke="#D8DEE6" stroke-width="1.0"/>
+<text x="24.0" y="88.0" font-family="Helvetica" font-size="20" fill="#1E2A3A" font-weight="bold">Indicator Store</text>
+<text x="24.0" y="108.0" font-family="Helvetica" font-size="11" fill="#5A6472">Everything the resolver currently knows is bad — and the allowlist that overrides it.</text>
+<rect x="24.0" y="128.0" width="137.6" height="32.0" fill="#0FA3A3" rx="6" fill-opacity="0.12"/>
+<rect x="24.0" y="128.0" width="137.6" height="32.0" fill="none" stroke="#0FA3A3" stroke-width="1.0" rx="6"/>
+<text x="92.8" y="149.0" font-family="Helvetica" font-size="11.5" fill="#0FA3A3" font-weight="bold" text-anchor="middle">Indicators  1,284,771</text>
+<text x="222.9" y="149.0" font-family="Helvetica" font-size="11.5" fill="#5A6472" text-anchor="middle">Allowlist  248</text>
+<text x="336.0" y="149.0" font-family="Helvetica" font-size="11.5" fill="#5A6472" text-anchor="middle">Expired  7,902</text>
+<text x="24.0" y="170.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-weight="bold"></text>
+<rect x="24.0" y="176.0" width="420.0" height="34.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="34.0" y="197.0" font-family="Helvetica" font-size="11" fill="#8A94A2">Search domain, e.g. *.example or exact FQDN</text>
+<text x="460.0" y="170.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-weight="bold"></text>
+<rect x="460.0" y="176.0" width="190.0" height="34.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="470.0" y="197.0" font-family="Helvetica" font-size="11" fill="#1E2A3A">Source: All feeds</text>
+<polyline points="632.0,190.0 636.0,195.0 640.0,190.0" fill="none" stroke="#5A6472" stroke-width="1.3"/>
+<text x="662.0" y="170.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-weight="bold"></text>
+<rect x="662.0" y="176.0" width="180.0" height="34.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="672.0" y="197.0" font-family="Helvetica" font-size="11" fill="#1E2A3A">Threat type: All</text>
+<polyline points="824.0,190.0 828.0,195.0 832.0,190.0" fill="none" stroke="#5A6472" stroke-width="1.3"/>
+<text x="854.0" y="170.0" font-family="Helvetica" font-size="10" fill="#5A6472" font-weight="bold"></text>
+<rect x="854.0" y="176.0" width="170.0" height="34.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="5"/>
+<text x="864.0" y="197.0" font-family="Helvetica" font-size="11" fill="#1E2A3A">Status: Active</text>
+<polyline points="1006.0,190.0 1010.0,195.0 1014.0,190.0" fill="none" stroke="#5A6472" stroke-width="1.3"/>
+<rect x="1166.0" y="176.0" width="96.0" height="34.0" fill="#0FA3A3" rx="5"/>
+<text x="1214.0" y="197.0" font-family="Helvetica" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Search</text>
+<rect x="1274.0" y="176.0" width="102.0" height="34.0" fill="#FFFFFF" stroke="#0FA3A3" stroke-width="1.0" rx="5"/>
+<text x="1325.0" y="197.0" font-family="Helvetica" font-size="11" fill="#0FA3A3" font-weight="bold" text-anchor="middle">Export</text>
+<rect x="24.0" y="228.0" width="880.0" height="598.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="40.0" y="254.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">Active indicators</text>
+<text x="40.0" y="271.0" font-family="Helvetica" font-size="10" fill="#5A6472">1,284,771 domains from 7 sources · click a row for provenance</text>
+<rect x="25.0" y="284.0" width="878.0" height="30.0" fill="#F5F7FA" rx="0"/>
+<line x1="25.0" y1="314.0" x2="903.0" y2="314.0" stroke="#D8DEE6" stroke-width="1.0"/>
+<text x="37.0" y="304.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">DOMAIN</text>
+<text x="317.0" y="304.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">THREAT TYPE</text>
+<text x="483.0" y="304.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold" text-anchor="end">CONF.</text>
+<text x="568.0" y="304.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold" text-anchor="end">SOURCES</text>
+<text x="592.0" y="304.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">FIRST SEEN</text>
+<text x="702.0" y="304.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">VALID UNTIL</text>
+<text x="812.0" y="304.0" font-family="Helvetica" font-size="9.5" fill="#5A6472" font-weight="bold">STATUS</text>
+<text x="37.0" y="334.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">login-secure-update.example</text>
+<text x="317.0" y="334.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">Phishing</text>
+<text x="483.0" y="334.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.95</text>
+<text x="568.0" y="334.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">3</text>
+<text x="592.0" y="334.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-02</text>
+<text x="702.0" y="334.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-09</text>
+<text x="812.0" y="334.5" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Active</text>
+<line x1="25.0" y1="348.0" x2="903.0" y2="348.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="348.0" width="878.0" height="34.0" fill="#FAFBFC"/>
+<text x="37.0" y="368.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">mx-relay-backup.example</text>
+<text x="317.0" y="368.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">C2</text>
+<text x="483.0" y="368.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.88</text>
+<text x="568.0" y="368.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">2</text>
+<text x="592.0" y="368.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-09-28</text>
+<text x="702.0" y="368.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-12</text>
+<text x="812.0" y="368.5" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Active</text>
+<line x1="25.0" y1="382.0" x2="903.0" y2="382.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="402.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">p0rtal-signin.invalid</text>
+<text x="317.0" y="402.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">Phishing</text>
+<text x="483.0" y="402.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.91</text>
+<text x="568.0" y="402.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">1</text>
+<text x="592.0" y="402.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-05</text>
+<text x="702.0" y="402.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-12</text>
+<text x="812.0" y="402.5" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Active</text>
+<line x1="25.0" y1="416.0" x2="903.0" y2="416.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="416.0" width="878.0" height="34.0" fill="#FAFBFC"/>
+<text x="37.0" y="436.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">ads-tracker-9.example</text>
+<text x="317.0" y="436.5" font-family="Helvetica" font-size="10.5" fill="#F4B400" font-weight="bold">Advertising</text>
+<text x="483.0" y="436.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.70</text>
+<text x="568.0" y="436.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">1</text>
+<text x="592.0" y="436.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-08-14</text>
+<text x="702.0" y="436.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">—</text>
+<text x="812.0" y="436.5" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Active</text>
+<line x1="25.0" y1="450.0" x2="903.0" y2="450.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="470.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">c2-fallback-3.example</text>
+<text x="317.0" y="470.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">C2</text>
+<text x="483.0" y="470.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.82</text>
+<text x="568.0" y="470.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">2</text>
+<text x="592.0" y="470.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-09-30</text>
+<text x="702.0" y="470.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-14</text>
+<text x="812.0" y="470.5" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Active</text>
+<line x1="25.0" y1="484.0" x2="903.0" y2="484.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="484.0" width="878.0" height="34.0" fill="#FAFBFC"/>
+<text x="37.0" y="504.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">malware-drop-7.test</text>
+<text x="317.0" y="504.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">Malware</text>
+<text x="483.0" y="504.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.97</text>
+<text x="568.0" y="504.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">4</text>
+<text x="592.0" y="504.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-09-21</text>
+<text x="702.0" y="504.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-21</text>
+<text x="812.0" y="504.5" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Active</text>
+<line x1="25.0" y1="518.0" x2="903.0" y2="518.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="538.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">crypto-miner-pool.example</text>
+<text x="317.0" y="538.5" font-family="Helvetica" font-size="10.5" fill="#7A5AF0" font-weight="bold">Cryptomining</text>
+<text x="483.0" y="538.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.76</text>
+<text x="568.0" y="538.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">1</text>
+<text x="592.0" y="538.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-09-11</text>
+<text x="702.0" y="538.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">—</text>
+<text x="812.0" y="538.5" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Active</text>
+<line x1="25.0" y1="552.0" x2="903.0" y2="552.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="552.0" width="878.0" height="34.0" fill="#FAFBFC"/>
+<text x="37.0" y="572.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">fake-invoice-pay.invalid</text>
+<text x="317.0" y="572.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">Phishing</text>
+<text x="483.0" y="572.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.93</text>
+<text x="568.0" y="572.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">2</text>
+<text x="592.0" y="572.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-04</text>
+<text x="702.0" y="572.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-11</text>
+<text x="812.0" y="572.5" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Active</text>
+<line x1="25.0" y1="586.0" x2="903.0" y2="586.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="37.0" y="606.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">botnet-cnc-22.example</text>
+<text x="317.0" y="606.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">C2</text>
+<text x="483.0" y="606.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.89</text>
+<text x="568.0" y="606.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">3</text>
+<text x="592.0" y="606.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-09-19</text>
+<text x="702.0" y="606.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-19</text>
+<text x="812.0" y="606.5" font-family="Helvetica" font-size="10.5" fill="#2EA46A" font-weight="bold">Active</text>
+<line x1="25.0" y1="620.0" x2="903.0" y2="620.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<rect x="25.0" y="620.0" width="878.0" height="34.0" fill="#FAFBFC"/>
+<text x="37.0" y="640.5" font-family="Courier" font-size="10.5" fill="#1E2A3A">suspicious-dl.test</text>
+<text x="317.0" y="640.5" font-family="Helvetica" font-size="10.5" fill="#F0523D" font-weight="bold">Malware</text>
+<text x="483.0" y="640.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">0.65</text>
+<text x="568.0" y="640.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A" text-anchor="end">1</text>
+<text x="592.0" y="640.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-01</text>
+<text x="702.0" y="640.5" font-family="Helvetica" font-size="10.5" fill="#1E2A3A">2026-10-08</text>
+<text x="812.0" y="640.5" font-family="Helvetica" font-size="10.5" fill="#F4B400" font-weight="bold">Low conf.</text>
+<text x="40.0" y="790.0" font-family="Helvetica" font-size="10.5" fill="#5A6472">Showing 1–10 of 1,284,771</text>
+<rect x="928.0" y="228.0" width="448.0" height="598.0" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1.0" rx="8"/>
+<text x="944.0" y="254.0" font-family="Helvetica" font-size="13" fill="#1E2A3A" font-weight="bold">Indicator detail</text>
+<text x="944.0" y="271.0" font-family="Helvetica" font-size="10" fill="#5A6472">login-secure-update.example</text>
+<text x="944.0" y="292.0" font-family="Helvetica" font-size="9" fill="#5A6472" font-weight="bold">PROVENANCE</text>
+<rect x="944.0" y="302.0" width="416.0" height="44.0" fill="#FAFBFC" stroke="#D8DEE6" stroke-width="1.0" rx="6"/>
+<circle cx="958.0" cy="324.0" r="4.0" fill="#2EA46A"/>
+<text x="970.0" y="322.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold">phishing-feed</text>
+<text x="970.0" y="337.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">added 2026-10-02 06:00</text>
+<rect x="944.0" y="354.0" width="416.0" height="44.0" fill="#FAFBFC" stroke="#D8DEE6" stroke-width="1.0" rx="6"/>
+<circle cx="958.0" cy="376.0" r="4.0" fill="#2EA46A"/>
+<text x="970.0" y="374.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold">taxii-collection</text>
+<text x="970.0" y="389.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">added 2026-10-02 06:15</text>
+<rect x="944.0" y="406.0" width="416.0" height="44.0" fill="#FAFBFC" stroke="#D8DEE6" stroke-width="1.0" rx="6"/>
+<circle cx="958.0" cy="428.0" r="4.0" fill="#2EA46A"/>
+<text x="970.0" y="426.0" font-family="Helvetica" font-size="11" fill="#1E2A3A" font-weight="bold">local-manual</text>
+<text x="970.0" y="441.0" font-family="Helvetica" font-size="9.5" fill="#5A6472">added 2026-10-03 11:02</text>
+<text x="944.0" y="464.0" font-family="Helvetica" font-size="9" fill="#5A6472" font-weight="bold">ATTRIBUTES</text>
+<text x="944.0" y="490.0" font-family="Helvetica" font-size="10" fill="#5A6472">Threat type</text>
+<text x="1360.0" y="490.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" font-weight="bold" text-anchor="end">phishing</text>
+<line x1="944.0" y1="498.0" x2="1360.0" y2="498.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="944.0" y="518.0" font-family="Helvetica" font-size="10" fill="#5A6472">Confidence</text>
+<text x="1360.0" y="518.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" font-weight="bold" text-anchor="end">0.95 (max of sources)</text>
+<line x1="944.0" y1="526.0" x2="1360.0" y2="526.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="944.0" y="546.0" font-family="Helvetica" font-size="10" fill="#5A6472">First seen</text>
+<text x="1360.0" y="546.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" font-weight="bold" text-anchor="end">2026-10-02 06:00</text>
+<line x1="944.0" y1="554.0" x2="1360.0" y2="554.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="944.0" y="574.0" font-family="Helvetica" font-size="10" fill="#5A6472">Last confirmed</text>
+<text x="1360.0" y="574.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" font-weight="bold" text-anchor="end">2026-10-06 06:00</text>
+<line x1="944.0" y1="582.0" x2="1360.0" y2="582.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="944.0" y="602.0" font-family="Helvetica" font-size="10" fill="#5A6472">Valid until</text>
+<text x="1360.0" y="602.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" font-weight="bold" text-anchor="end">2026-10-09 06:00  (feed TTL 7 d)</text>
+<line x1="944.0" y1="610.0" x2="1360.0" y2="610.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="944.0" y="630.0" font-family="Helvetica" font-size="10" fill="#5A6472">Match mode</text>
+<text x="1360.0" y="630.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" font-weight="bold" text-anchor="end">exact + subdomains</text>
+<line x1="944.0" y1="638.0" x2="1360.0" y2="638.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="944.0" y="658.0" font-family="Helvetica" font-size="10" fill="#5A6472">Times matched</text>
+<text x="1360.0" y="658.0" font-family="Helvetica" font-size="10" fill="#1E2A3A" font-weight="bold" text-anchor="end">388</text>
+<line x1="944.0" y1="666.0" x2="1360.0" y2="666.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="944.0" y="682.0" font-family="Helvetica" font-size="9" fill="#5A6472" font-weight="bold">STIX 2.1 SOURCE OBJECT</text>
+<rect x="944.0" y="690.0" width="416.0" height="92.0" fill="#F7F9FB" stroke="#D8DEE6" stroke-width="1.0" rx="6"/>
+<text x="954.0" y="708.0" font-family="Courier" font-size="8.5" fill="#5A6472">{ "type": "indicator",</text>
+<text x="954.0" y="721.0" font-family="Courier" font-size="8.5" fill="#5A6472">  "spec_version": "2.1",</text>
+<text x="954.0" y="734.0" font-family="Courier" font-size="8.5" fill="#5A6472">  "pattern_type": "stix",</text>
+<text x="954.0" y="747.0" font-family="Courier" font-size="8.5" fill="#5A6472">  "pattern": "[domain-name:value =</text>
+<text x="954.0" y="760.0" font-family="Courier" font-size="8.5" fill="#5A6472">     'login-secure-update.example']",</text>
+<text x="954.0" y="773.0" font-family="Courier" font-size="8.5" fill="#5A6472">  "valid_until": "2026-10-09T06:00:00Z" }</text>
+<rect x="944.0" y="800.0" width="203.0" height="32.0" fill="#FFFFFF" stroke="#2EA46A" stroke-width="1.0" rx="5"/>
+<text x="1045.5" y="820.0" font-family="Helvetica" font-size="11" fill="#2EA46A" font-weight="bold" text-anchor="middle">Move to allowlist</text>
+<rect x="1157.0" y="800.0" width="203.0" height="32.0" fill="#FFFFFF" stroke="#F0523D" stroke-width="1.0" rx="5"/>
+<text x="1258.5" y="820.0" font-family="Helvetica" font-size="11" fill="#F0523D" font-weight="bold" text-anchor="middle">Report false positive</text>
+<line x1="24.0" y1="848.0" x2="1376.0" y2="848.0" stroke="#E8ECF1" stroke-width="1.0"/>
+<text x="24.0" y="868.0" font-family="Helvetica" font-size="9.5" fill="#8A94A2" font-weight="bold">Wireframe W-04 — Indicator store, provenance and allowlist</text>
+<text x="1376.0" y="868.0" font-family="Helvetica" font-size="9.5" fill="#8A94A2" text-anchor="end">DNS Filtering Service · PLAN-W09-G (DNSF-2) · illustrative fixture data, not measured results</text>
+</svg>
