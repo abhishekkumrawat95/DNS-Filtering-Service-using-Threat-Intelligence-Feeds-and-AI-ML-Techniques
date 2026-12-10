@@ -1,11 +1,3 @@
-"""
-Shared typed data models for the DNS Filtering Service.
-
-Defines the interface data transfer objects (DTOs) between:
-- Saksham's DNS Resolver (query pipeline, cache, query logging)
-- Gayatri's Threat Intelligence & Indicator Store (allowlist, feed lookup)
-- Abhishek's AI/ML Detection Subsystem (DGA and DNS-tunnelling prediction)
-"""
 from __future__ import annotations
 
 import math
@@ -18,7 +10,6 @@ from common.domain import normalize_domain
 
 
 class DetectionStatus(str, Enum):
-    """Execution status for an AI/ML detection or inference call."""
     SUCCESS = "success"
     TIMEOUT = "timeout"
     ERROR = "error"
@@ -26,18 +17,11 @@ class DetectionStatus(str, Enum):
 
 
 class ThreatLookupAction(str, Enum):
-    """Resolution action resulting from threat intelligence lookup."""
     ALLOWED = "allowed"
     BLOCKED = "blocked"
 
 
 class QueryLogReasonCode(str, Enum):
-    """
-    The exact 7 canonical resolver decision reason codes defined in schema.sql:
-    query_log.reason_code (cache_hit | allowlist | feed_match | dga_model | tunnel_model | policy | upstream)
-
-    These are the ONLY reason codes permitted to be persisted in query_log.
-    """
     CACHE_HIT = "cache_hit"
     ALLOWLIST = "allowlist"
     FEED_MATCH = "feed_match"
@@ -47,21 +31,12 @@ class QueryLogReasonCode(str, Enum):
     UPSTREAM = "upstream"
 
 
-# Frozen set of the 7 documented query_log reason codes for fast O(1) membership validation
 VALID_QUERY_LOG_REASON_CODES: FrozenSet[str] = frozenset(
     code.value for code in QueryLogReasonCode
 )
 
 
 class ThreatLookupReasonCode(str, Enum):
-    """
-    Intermediate reason codes returned by threat_intel lookup (IF-1).
-
-    Note:
-    - 'allowlist' and 'feed_match' may translate to final query_log reasons.
-    - 'clean' and 'error' are internal intermediate lookup signals and must
-      NEVER be written into query_log.
-    """
     ALLOWLIST = "allowlist"
     FEED_MATCH = "feed_match"
     CLEAN = "clean"
@@ -70,17 +45,11 @@ class ThreatLookupReasonCode(str, Enum):
 
 @dataclass
 class ThreatLookupResult:
-    """
-    Contract for threat intelligence / allowlist lookup (IF-1).
-
-    Satisfies Gayatri's SRS Section 3.2 (IF-1):
-    In-process, synchronous lookup of a domain against the allowlist and indicator store.
-    """
     action: ThreatLookupAction
-    reason_code: str  # 'allowlist', 'feed_match', 'clean', 'error'
+    reason_code: str
     matched_pattern: Optional[str] = None
-    threat_type: Optional[str] = None  # 'phishing', 'malware', 'c2', 'dga', etc.
-    confidence: float = 0.0  # 0.0 to 1.0
+    threat_type: Optional[str] = None
+    confidence: float = 0.0
     indicator_id: Optional[int] = None
     source_name: Optional[str] = None
 
@@ -99,7 +68,6 @@ class ThreatLookupResult:
         matched_pattern: Optional[str] = None,
         source_name: Optional[str] = None,
     ) -> ThreatLookupResult:
-        """Helper to create an allowed result."""
         return cls(
             action=ThreatLookupAction.ALLOWED,
             reason_code=reason_code,
@@ -118,7 +86,6 @@ class ThreatLookupResult:
         source_name: Optional[str] = None,
         matched_pattern: Optional[str] = None,
     ) -> ThreatLookupResult:
-        """Helper to create a blocked result."""
         return cls(
             action=ThreatLookupAction.BLOCKED,
             reason_code=reason_code,
@@ -130,14 +97,12 @@ class ThreatLookupResult:
         )
 
     def to_dict(self) -> Dict[str, Any]:
-        """Convert result to dictionary."""
         d = asdict(self)
         d["action"] = self.action.value
         return d
 
     @classmethod
     def from_dict(cls, data: Dict[str, Any]) -> ThreatLookupResult:
-        """Instantiate result from dictionary."""
         return cls(
             action=ThreatLookupAction(data["action"]),
             reason_code=data["reason_code"],
@@ -151,20 +116,11 @@ class ThreatLookupResult:
 
 @dataclass
 class DetectionResult:
-    """
-    Contract for AI/ML model inference calls (DGA and DNS tunnelling).
-
-    Safety Invariant:
-    A prediction failure (timeout or runtime error) or skipped inference must NEVER
-    be equated with a benign prediction. When status is TIMEOUT, ERROR, or SKIPPED:
-    - is_threat is strictly None (preventing caller from treating it as benign).
-    - score is strictly None (failed or skipped runs cannot report confidence).
-    """
     status: DetectionStatus
     model_name: str
     model_version: str
     is_threat: Optional[bool] = None
-    score: Optional[float] = None  # Model confidence/probability in [0.0, 1.0]
+    score: Optional[float] = None
     error_message: Optional[str] = None
     latency_ms: float = 0.0
 
@@ -203,7 +159,6 @@ class DetectionResult:
                 raise ValueError(f"Successful detection must provide numeric score in [0.0, 1.0], got {self.score}")
             self.score = float(self.score)
         elif self.status in (DetectionStatus.TIMEOUT, DetectionStatus.ERROR, DetectionStatus.SKIPPED):
-            # Strict safety enforcement: do not allow is_threat or score to be set on failure/skip
             if self.is_threat is not None:
                 raise ValueError(
                     f"Detection failures or skips ({self.status.value}) must have is_threat=None; "
@@ -217,22 +172,18 @@ class DetectionResult:
 
     @property
     def is_benign(self) -> bool:
-        """True ONLY if inference succeeded and determined the input is not a threat."""
         return self.status == DetectionStatus.SUCCESS and self.is_threat is False
 
     @property
     def is_malicious(self) -> bool:
-        """True ONLY if inference succeeded and determined the input is a threat."""
         return self.status == DetectionStatus.SUCCESS and self.is_threat is True
 
     @property
     def is_failure(self) -> bool:
-        """True if the prediction timed out or encountered an error."""
         return self.status in (DetectionStatus.TIMEOUT, DetectionStatus.ERROR)
 
     @property
     def is_skipped(self) -> bool:
-        """True if inference was intentionally skipped."""
         return self.status == DetectionStatus.SKIPPED
 
     @classmethod
@@ -244,7 +195,6 @@ class DetectionResult:
         score: float,
         latency_ms: float = 0.0,
     ) -> DetectionResult:
-        """Factory for successful prediction."""
         return cls(
             status=DetectionStatus.SUCCESS,
             model_name=model_name,
@@ -262,7 +212,6 @@ class DetectionResult:
         latency_ms: float = 0.0,
         error_message: str = "Inference timed out",
     ) -> DetectionResult:
-        """Factory for prediction timeout."""
         return cls(
             status=DetectionStatus.TIMEOUT,
             model_name=model_name,
@@ -281,7 +230,6 @@ class DetectionResult:
         error_message: str,
         latency_ms: float = 0.0,
     ) -> DetectionResult:
-        """Factory for prediction error/exception."""
         return cls(
             status=DetectionStatus.ERROR,
             model_name=model_name,
@@ -299,7 +247,6 @@ class DetectionResult:
         model_version: str,
         reason: str = "Detection skipped",
     ) -> DetectionResult:
-        """Factory for intentionally skipped detection."""
         return cls(
             status=DetectionStatus.SKIPPED,
             model_name=model_name,
@@ -311,14 +258,12 @@ class DetectionResult:
         )
 
     def to_dict(self) -> Dict[str, Any]:
-        """Convert result to dictionary."""
         d = asdict(self)
         d["status"] = self.status.value
         return d
 
     @classmethod
     def from_dict(cls, data: Dict[str, Any]) -> DetectionResult:
-        """Instantiate result from dictionary."""
         return cls(
             status=DetectionStatus(data["status"]),
             model_name=data["model_name"],
@@ -331,35 +276,16 @@ class DetectionResult:
 
 
 def _current_utc_iso() -> str:
-    """Return current UTC timestamp with millisecond precision in ISO-8601 format."""
     now = datetime.now(timezone.utc)
     return now.strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3] + "Z"
 
 
 @dataclass
 class QueryLogRecord:
-    """
-    Contract for query_log database persistence and dashboard telemetry (IF-2).
-
-    Directly matches the schema.sql query_log table:
-    - ts: ISO-8601 UTC timestamp string
-    - client_ip: Nullable string (allows internal/passive queries without known client IP)
-    - qname: Normalized domain query name
-    - qtype: Query type (A, AAAA, TXT, etc.)
-    - transport: 'udp', 'tcp', 'dot', 'doh', 'dtls'
-    - action: 'allowed' or 'blocked'
-    - reason_code: Exact one of the 7 documented schema codes in QueryLogReasonCode
-    - matched_indicator_id: ID of matched indicator (if feed match)
-    - model_name: Name of model that decided (if ML decided)
-    - model_score: Score returned by model (if ML decided)
-    - latency_ms: Resolution latency in milliseconds
-    - upstream_rcode: Response code from upstream (if forwarded)
-    - id: Database primary key (assigned upon insertion)
-    """
     qname: str
-    action: str  # 'allowed' | 'blocked'
-    reason_code: str  # Must be one of QueryLogReasonCode
-    client_ip: Optional[str] = None  # Nullable per project requirements
+    action: str
+    reason_code: str
+    client_ip: Optional[str] = None
     ts: str = field(default_factory=_current_utc_iso)
     qtype: str = "A"
     transport: str = "udp"
@@ -371,9 +297,6 @@ class QueryLogRecord:
     id: Optional[int] = None
 
     def __post_init__(self) -> None:
-        # qname is validated and canonicalized using the shared normalizer.
-        # allow_underscore=True permits valid DNS service/discovery records (e.g. _dmarc, _tcp)
-        # while enforcing RFC label length, total length, trailing dot, and IDNA constraints.
         self.qname = normalize_domain(self.qname, allow_underscore=True)
 
         if isinstance(self.reason_code, Enum):
@@ -382,8 +305,6 @@ class QueryLogRecord:
         if self.action not in ("allowed", "blocked"):
             raise ValueError(f"action must be 'allowed' or 'blocked', got '{self.action}'")
 
-        # Enforce that only the 7 documented schema reason codes can be stored in query_log.
-        # Intermediate values like 'clean' or 'error' are explicitly disallowed.
         if self.reason_code not in VALID_QUERY_LOG_REASON_CODES:
             raise ValueError(
                 f"Invalid query_log reason_code '{self.reason_code}'. Must be one of the 7 "
@@ -422,32 +343,9 @@ class QueryLogRecord:
                 raise ValueError("client_ip, if provided, must be a non-empty string")
 
     def to_dict(self) -> Dict[str, Any]:
-        """Convert record to dictionary for serialization, logging, or APIs."""
         return asdict(self)
 
     def to_db_dict(self, strict_not_null: bool = True) -> Dict[str, Any]:
-        """
-        Database logging adapter: adapts the record for insertion into the SQLite query_log table.
-
-        Logging Adapter Strategy (schema.sql compliance):
-        schema.sql defines `client_ip TEXT NOT NULL` for client attribution (DASH-04).
-        If a QueryLogRecord has client_ip=None (e.g. from an internal health-check, synthetic probe,
-        or offline analysis without client IP):
-
-        - By default (strict_not_null=True), this adapter raises ValueError rather than
-          silently inserting a fake IP address (like 0.0.0.0 or 127.0.0.1) or failing at the
-          database NOT NULL constraint.
-
-        - strict_not_null=False suppresses this guard and emits client_ip as None (SQL NULL).
-          IMPORTANT: This option does NOT inspect or verify the actual database schema. It is
-          the caller's sole responsibility to confirm — independently and out-of-band — that
-          the target database schema has been amended to permit NULL in client_ip before passing
-          this flag. Passing strict_not_null=False against an unamended NOT NULL schema will
-          result in a database-level IntegrityError at insertion time, not a Python error.
-
-        - If id is None (autoincrement primary key), it is omitted from the insertion dictionary
-          so that the database assigns the next sequential ID.
-        """
         if strict_not_null and self.client_ip is None:
             raise ValueError(
                 "Cannot adapt QueryLogRecord for schema.sql query_log insert: client_ip is None. "
@@ -463,7 +361,6 @@ class QueryLogRecord:
 
     @classmethod
     def from_dict(cls, data: Dict[str, Any]) -> QueryLogRecord:
-        """Instantiate record from dictionary."""
         return cls(
             qname=data["qname"],
             action=data["action"],

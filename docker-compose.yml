@@ -1,0 +1,40 @@
+version: "3.8"
+
+services:
+  dns-filter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dns-filtering-service
+    restart: unless-stopped
+    ports:
+      - "5354:5354/udp"
+      - "8080:8080/tcp"
+    environment:
+      - DNS_HOST=0.0.0.0
+      - DNS_PORT=5354
+      - WEB_HOST=0.0.0.0
+      - WEB_PORT=8080
+      - UPSTREAM_DNS=${UPSTREAM_DNS:-8.8.8.8}
+      - DNS_DB_PATH=/data/dns_filtering.db
+      - RETENTION_DAYS=${RETENTION_DAYS:-30}
+    volumes:
+      - dns_data:/data
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1024M
+        reservations:
+          cpus: "0.25"
+          memory: 256M
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; resp = urllib.request.urlopen('http://127.0.0.1:8080/api/status', timeout=3); exit(0 if resp.getcode() == 200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  dns_data:
+    name: dns_filtering_data

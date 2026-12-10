@@ -1,0 +1,62 @@
+{
+  "model_name": "dga_baseline_rf",
+  "model_version": "1.0.0",
+  "algorithm": "RandomForestClassifier",
+  "library_versions": {
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0",
+    "numpy": "2.5.4"
+  },
+  "feature_names": [
+    "consonant_ratio",
+    "digit_ratio",
+    "entropy_full",
+    "entropy_leftmost",
+    "hyphen_count",
+    "leftmost_length",
+    "max_char_run",
+    "num_labels",
+    "tld_length",
+    "total_length",
+    "unique_char_ratio",
+    "vowel_ratio"
+  ],
+  "feature_count": 12,
+  "trained_at_utc": "2026-10-28T06:04:08.753807+00:00",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 12,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "random_state": 42
+  },
+  "dataset": {
+    "total_raw_rows": 10000,
+    "valid_rows": 10000,
+    "invalid_rows": 0,
+    "unique_domains": 10000,
+    "legit_count": 5019,
+    "dga_count": 4981,
+    "file_sha256": "8e6ed2cce7cf9230c92401748847c3955b53cca355fa568263aadd615e1e1ef1"
+  },
+  "metrics": {
+    "accuracy": 0.7925,
+    "precision": 0.8521212121212122,
+    "recall": 0.7058232931726908,
+    "f1_score": 0.7721032399780341,
+    "false_positive_rate": 0.12151394422310757,
+    "roc_auc": 0.8736964791436663,
+    "confusion_matrix": {
+      "tn": 882,
+      "fp": 122,
+      "fn": 293,
+      "tp": 703
+    },
+    "latency_ms_mean": 9.523550400001113,
+    "latency_ms_median": 8.817199995974079,
+    "latency_ms_p95": 13.237025002672448,
+    "latency_ms_p99": 20.283467000044762,
+    "test_samples": 2000
+  }
+}

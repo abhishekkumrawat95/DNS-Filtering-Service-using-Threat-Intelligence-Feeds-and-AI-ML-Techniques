@@ -1,24 +1,9 @@
-"""
-Canonical domain name normalization and reversal utilities.
-
-Complies with RFC 1034, RFC 1035, and RFC 5890 (IDNA):
-- Lowercase conversion
-- Whitespace stripping
-- Trailing dot removal
-- IDNA / Punycode encoding
-- RFC label length (1-63 octets) and total length (<= 253 octets) validation
-- Reversed domain labels for prefix-based suffix matching
-- Strict RFC 952 / 1123 hostname syntax by default (rejects underscores)
-- Optional underscore support for general DNS service records (RFC 2782)
-"""
 from __future__ import annotations
 
 import re
 
-# RFC 952 / RFC 1123 hostname labels: alphanumeric and hyphens only
 _HOSTNAME_LABEL_REGEX = re.compile(r"^[a-z0-9-]+$")
 
-# Extended DNS record labels (e.g. RFC 2782 SRV, DKIM/DMARC) which permit underscores
 _DNS_LABEL_REGEX = re.compile(r"^[a-z0-9_-]+$")
 
 MAX_DOMAIN_LENGTH = 253
@@ -26,34 +11,6 @@ MAX_LABEL_LENGTH = 63
 
 
 def normalize_domain(domain: str, allow_underscore: bool = False) -> str:
-    """
-    Normalize a domain name to its canonical ASCII / Punycode representation.
-
-    Rules applied:
-    1. Validates input type (must be str).
-    2. Strips leading and trailing whitespace.
-    3. Strips trailing dots (FQDN notation).
-    4. Converts to lowercase.
-    5. Encodes non-ASCII unicode characters via IDNA (Punycode).
-    6. Validates total domain length (<= 253 characters) and label length (1-63 characters).
-    7. Validates label syntax:
-       - By default (allow_underscore=False), enforces strict RFC 952 / RFC 1123 hostname syntax:
-         only letters a-z, digits 0-9, and hyphen '-'; underscores are rejected.
-       - If allow_underscore=True (or via normalize_dns_name), permits underscores for DNS
-         service records (e.g. '_dmarc', '_tcp').
-       - Hyphens cannot start or end any label.
-
-    Args:
-        domain: Raw domain string (e.g. '  WwW.ExAmPlE.CoM.  ' or 'münchen.de')
-        allow_underscore: Whether to permit underscores in labels (default False).
-
-    Returns:
-        Canonical normalized ASCII domain string (e.g. 'www.example.com' or 'xn--mnchen-3ya.de')
-
-    Raises:
-        TypeError: If domain is not a string.
-        ValueError: If domain is empty, exceeds length limits, or contains invalid labels/characters.
-    """
     if not isinstance(domain, str):
         raise TypeError(f"Domain must be a string, got {type(domain).__name__}")
 
@@ -61,14 +18,12 @@ def normalize_domain(domain: str, allow_underscore: bool = False) -> str:
     if not cleaned:
         raise ValueError("Domain name cannot be empty or whitespace only")
 
-    # Strip trailing FQDN dots (e.g., 'example.com.' -> 'example.com')
     cleaned = cleaned.rstrip(".")
     if not cleaned:
         raise ValueError("Domain name cannot be empty or root dot only")
 
     cleaned = cleaned.lower()
 
-    # Convert IDN to ASCII (Punycode)
     try:
         ascii_domain = cleaned.encode("idna").decode("ascii")
     except (UnicodeError, UnicodeEncodeError, UnicodeDecodeError) as err:
@@ -110,59 +65,133 @@ def normalize_domain(domain: str, allow_underscore: bool = False) -> str:
 
 
 def normalize_dns_name(domain: str) -> str:
-    """
-    Normalize a general DNS resource record name, permitting underscores
-    for service records (RFC 2782) and TXT/DKIM/DMARC records.
-
-    Convenience wrapper around normalize_domain(domain, allow_underscore=True).
-    """
     return normalize_domain(domain, allow_underscore=True)
 
 
 def reverse_domain(domain: str, allow_underscore: bool = False) -> str:
-    """
-    Convert a domain name into its reversed-label format for prefix-based suffix matching.
-
-    Example:
-        'api.threat.example.com' -> 'com.example.threat.api'
-
-    Why reversed domains?
-    As defined in the project SRS (Section 6.2):
-    Storing the reversed domain ('com.example.www') enables indexed prefix scans
-    in SQL/tries for parent domain rules. For example, blocking 'example.com'
-    (reversed 'com.example') matches any subdomain 'sub.example.com'
-    (reversed 'com.example.sub') because 'com.example.sub'.startswith('com.example.').
-
-    Args:
-        domain: Raw or normalized domain name.
-        allow_underscore: Whether to permit underscores in labels (default False).
-
-    Returns:
-        Reversed dot-separated label string.
-    """
     normalized = normalize_domain(domain, allow_underscore=allow_underscore)
     labels = normalized.split(".")
     labels.reverse()
     return ".".join(labels)
 
 
+TWO_PART_PUBLIC_SUFFIXES = frozenset({
+    "co.uk", "org.uk", "me.uk", "ltd.uk", "plc.uk", "net.uk", "sch.uk", "ac.uk", "gov.uk",
+    "com.au", "net.au", "org.au", "edu.au", "gov.au", "asn.au", "id.au",
+    "co.nz", "net.nz", "org.nz", "govt.nz", "ac.nz", "school.nz",
+    "co.jp", "ne.jp", "or.jp", "ac.jp", "ad.jp", "ed.jp", "go.jp", "gr.jp",
+    "co.in", "net.in", "org.in", "gen.in", "firm.in", "ind.in", "nic.in", "ac.in", "edu.in", "res.in", "gov.in",
+    "com.br", "net.br", "org.br", "gov.br", "edu.br",
+    "co.za", "net.za", "org.za", "ac.za", "gov.za",
+    "co.il", "org.il", "net.il", "ac.il", "gov.il",
+    "com.cn", "net.cn", "org.cn", "gov.cn", "edu.cn",
+    "com.sg", "net.sg", "org.sg", "gov.sg", "edu.sg",
+    "com.hk", "net.hk", "org.hk", "gov.hk", "edu.hk",
+    "com.tw", "net.tw", "org.tw", "gov.tw", "edu.tw",
+    "com.mx", "net.mx", "org.mx", "gob.mx", "edu.mx",
+    "com.tr", "net.tr", "org.tr", "gov.tr", "edu.tr",
+})
+
+
+def extract_registered_domain(domain: str, allow_underscore: bool = False) -> str:
+    norm = normalize_domain(domain, allow_underscore=allow_underscore)
+    labels = norm.split(".")
+    if len(labels) <= 2:
+        return norm
+
+    suffix_candidate = f"{labels[-2]}.{labels[-1]}"
+    if suffix_candidate in TWO_PART_PUBLIC_SUFFIXES:
+        if len(labels) >= 3:
+            return f"{labels[-3]}.{suffix_candidate}"
+        return norm
+
+    return f"{labels[-2]}.{labels[-1]}"
+
+
 def is_subdomain_or_exact(query_domain: str, target_domain: str, allow_underscore: bool = False) -> bool:
-    """
-    Check if query_domain exactly matches or is a subdomain of target_domain.
-
-    Example:
-        is_subdomain_or_exact('login.example.com', 'example.com') -> True
-        is_subdomain_or_exact('example.com', 'example.com') -> True
-        is_subdomain_or_exact('anotherexample.com', 'example.com') -> False
-
-    Args:
-        query_domain: The domain being resolved / looked up.
-        target_domain: The rule domain (e.g. from an allowlist or blocklist).
-        allow_underscore: Whether to permit underscores in labels.
-
-    Returns:
-        True if query_domain is equal to target_domain or is a subdomain of target_domain.
-    """
     rev_query = reverse_domain(query_domain, allow_underscore=allow_underscore)
     rev_target = reverse_domain(target_domain, allow_underscore=allow_underscore)
     return rev_query == rev_target or rev_query.startswith(rev_target + ".")
+
+
+KNOWN_TRUSTED_DOMAINS: frozenset[str] = frozenset({
+    "google.com",
+    "googleapis.com",
+    "googletagmanager.com",
+    "google-analytics.com",
+    "gstatic.com",
+    "googleusercontent.com",
+    "youtube.com",
+    "ytimg.com",
+    "gmail.com",
+    "ggpht.com",
+    "gvt1.com",
+    "chatgpt.com",
+    "openai.com",
+    "oaistatic.com",
+    "oaiusercontent.com",
+    "anthropic.com",
+    "claude.ai",
+    "cloudflare.com",
+    "cdnjs.cloudflare.com",
+    "cloudflare-dns.com",
+    "cloudflareinsights.com",
+    "jsdelivr.net",
+    "unpkg.com",
+    "akamai.net",
+    "akamaiedge.net",
+    "fastly.net",
+    "microsoft.com",
+    "azure.com",
+    "windows.com",
+    "live.com",
+    "office.com",
+    "msn.com",
+    "bing.com",
+    "skype.com",
+    "msftconnecttest.com",
+    "apple.com",
+    "icloud.com",
+    "mzstatic.com",
+    "aaplimg.com",
+    "amazon.com",
+    "amazonaws.com",
+    "cloudfront.net",
+    "github.com",
+    "githubusercontent.com",
+    "githubassets.com",
+    "gitlab.com",
+    "svvv.edu.in",
+    "sviit.edu.in",
+    "linkedin.com",
+    "licdn.com",
+    "twitter.com",
+    "x.com",
+    "twimg.com",
+    "facebook.com",
+    "fbcdn.net",
+    "instagram.com",
+    "whatsapp.com",
+    "wikipedia.org",
+    "wikimedia.org",
+    "localhost",
+    "local",
+    "healthcheck.local",
+    "resolver.local",
+})
+
+
+def is_known_trusted_domain(domain: str, allow_underscore: bool = True) -> bool:
+    try:
+        norm = normalize_domain(domain, allow_underscore=allow_underscore)
+        if norm in KNOWN_TRUSTED_DOMAINS:
+            return True
+        apex = extract_registered_domain(norm, allow_underscore=allow_underscore)
+        if apex in KNOWN_TRUSTED_DOMAINS:
+            return True
+        for trusted in KNOWN_TRUSTED_DOMAINS:
+            if norm == trusted or norm.endswith("." + trusted):
+                return True
+    except Exception:
+        pass
+    return False

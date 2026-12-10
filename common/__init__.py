@@ -1,13 +1,8 @@
-"""
-Common shared library for DNS Filtering Service.
-
-Contains:
-- Domain normalization, IDNA conversion, and domain reversal utilities
-- Shared typed data models for threat intelligence lookups, detection predictions, and query logging
-"""
 from common.domain import (
     MAX_DOMAIN_LENGTH,
     MAX_LABEL_LENGTH,
+    TWO_PART_PUBLIC_SUFFIXES,
+    extract_registered_domain,
     is_subdomain_or_exact,
     normalize_dns_name,
     normalize_domain,
@@ -23,10 +18,19 @@ from common.models import (
     ThreatLookupReasonCode,
     ThreatLookupResult,
 )
+from common.time_utils import (
+    IST_TIMEZONE,
+    convert_utc_to_ist,
+    format_ist_datetime_12h,
+    format_ist_hour_bucket_12h,
+    format_ist_time_12h,
+)
 
 __all__ = [
+    "IST_TIMEZONE",
     "MAX_DOMAIN_LENGTH",
     "MAX_LABEL_LENGTH",
+    "TWO_PART_PUBLIC_SUFFIXES",
     "VALID_QUERY_LOG_REASON_CODES",
     "DetectionResult",
     "DetectionStatus",
@@ -35,6 +39,11 @@ __all__ = [
     "ThreatLookupAction",
     "ThreatLookupReasonCode",
     "ThreatLookupResult",
+    "convert_utc_to_ist",
+    "extract_registered_domain",
+    "format_ist_datetime_12h",
+    "format_ist_hour_bucket_12h",
+    "format_ist_time_12h",
     "is_subdomain_or_exact",
     "normalize_dns_name",
     "normalize_domain",

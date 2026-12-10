@@ -1,0 +1,13 @@
+# Core DNS and Network
+dnspython>=2.6.0
+
+# Web Dashboard and DoH REST API
+flask>=3.0.0
+
+# AI/ML Detection Engine
+scikit-learn>=1.4.0
+joblib>=1.3.0
+numpy>=1.26.0
+
+# Testing and Verification
+pytest>=8.0.0
